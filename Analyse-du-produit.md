@@ -1,4 +1,4 @@
-# consignes:
+# Consignes :
 Une analyse du produit développé par rapport à cette description initiale, avec
 une réflexion sur les différences obtenues. Le Product Owner peut se baser sur
 l’évolution du Backlog Produit pour mener cette discussion. L’accent sera mis sur
