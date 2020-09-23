@@ -1,4 +1,4 @@
-# Consignes:
+# Consignes :
 Une analyse de la mise en pratique de Scrum et du travail d’équipe : Qu’est-ce
 qui vous a le plus aidé, qu’est ce qui a posé problème, comment a évolué la
 capacité du groupe, comment les différents rôles ont été tenus, etc. Cette section
