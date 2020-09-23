@@ -5,7 +5,7 @@ capacité du groupe, comment les différents rôles ont été tenus, etc. Cette 
 sera typiquement sous la responsabilité du ou des étudiants qui ont tenu le rôle
 de Scrum Master durant le projet.
 # Versioning : 
-Utilisation du workflow "Gitflow"
+Utilisation du workflow "Gitflow"<br>
 <u>Le workflow Gitflow global est le suivant :</u><br>
 Une branche de développement (develop) est créée à partir de master.<br>
 Une branche de version (release) est créée à partir de develop.<br>
