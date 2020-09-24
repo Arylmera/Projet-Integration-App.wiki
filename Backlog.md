@@ -4,7 +4,7 @@
 <details>
 <summary>3. Création profil</summary>
 <p>
-<br>_**En tant qu'utilisateur je dois pouvoir créer un profil.**_<br>
+<br>**En tant qu'utilisateur je dois pouvoir créer un profil.**<br>
 </p>
 </details>
 <details><summary>4. Modification profil</summary><p>En tant qu'utilisateur je veux pourvoir modifier mon profil.</p></details>
