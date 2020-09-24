@@ -3,7 +3,7 @@
 2. En tant qu'utilisateur je veux avoir un onglet pour accéder a mon profil.
 3. En tant qu'utilisateur je dois pouvoir créer un profil.
 4. En tant qu'utilisateur je veux pourvoir modifier mon profile.
-<details><summary>5. Connexion</summary></details>
+<p><details><summary>5. Connexion</summary></details></p>
 6. En tant qu'utilisateur j'ai accès à un résumé de mes données.
 7. En tant qu'utilisateur je veux pouvoir voir le détail de mes données une par une.
 8. En tant qu'utilisateur je peux obtenir les informations d'une espèce précise.
