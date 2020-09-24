@@ -1,5 +1,6 @@
 # Backlog : 
 * https://blog-gestion-de-projet.com/comment-rediger-une-user-story-agile/
+* https://blog.engineering.publicissapient.fr/2018/05/31/comment-demarrer-avec-les-story-points/
 # Versioning : 
 * https://www.atlassian.com/fr/git/tutorials/comparing-workflows#!workflow-gitflow
 # Application mobile : 
