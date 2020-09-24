@@ -12,7 +12,7 @@
 11. En tant qu'utilisateur je dois pouvoir me connecter a mon capteur.
 12. En tant qu'utilisateur je souhaite pouvoir donner un nom a mon capteur.
 13. En tant qu'utilisateur je souhaite synchroniser mon capteur avec mon application.
-# Technical stories : 
+<h1>Technical stories :</h1> 
 1. Base de données
 2. API
 3. Capteur
