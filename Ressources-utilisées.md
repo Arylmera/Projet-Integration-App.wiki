@@ -1,3 +1,5 @@
+# Backlog : 
+* https://blog-gestion-de-projet.com/comment-rediger-une-user-story-agile/
 # Versioning : 
 * https://www.atlassian.com/fr/git/tutorials/comparing-workflows#!workflow-gitflow
 # Application mobile : 
