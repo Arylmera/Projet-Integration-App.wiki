@@ -17,5 +17,3 @@
 2. API
 3. Capteur
 4. Traitement des signaux
-# Détails : 
-* <u>US1 :<u/><br>
