@@ -1,5 +1,5 @@
 # Users stories : 
-1. En tant qu'utilisateur je veux avoir une application qui me présente les données de mon capteur.
+1. En tant qu'utilisateur j'ai accès à une page d'accueil au démarrage de l'application.
 2. En tant qu'utilisateur je veux avoir un onglet pour accéder a mon profil.
 3. En tant qu'utilisateur je dois pouvoir créer un profil.
 4. En tant qu'utilisateur je veux pourvoir modifier mon profile.
@@ -17,3 +17,5 @@
 2. API
 3. Capteur
 4. Traitement des signaux
+# Détails : 
+* <u>US1 :<u/><br>
