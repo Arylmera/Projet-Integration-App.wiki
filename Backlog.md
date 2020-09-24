@@ -12,6 +12,7 @@
 <p>
 <br>En tant qu'utilisateur je veux pouvoir me connecter dans mon application.<br>
 <h3>Description</h3>
+Dans la page profil, l'utilisateur est invité à entrer son adresse email et son mot de passe et de cliquer sur le bouton connexion afin d'être connecté avec son profil à l'application
 <h3>Acceptation</h3>
 <h3>Tâches techniques</h3>
 </p>
