@@ -80,7 +80,7 @@ Tâches techniques
 ----------
 
  </p>
-</details>
+`auteur de la us` </details>
 
 ----------
 #### `US4` En tant qu'utilisateur je veux pourvoir modifier mon profil.
@@ -95,6 +95,8 @@ Acceptation
 
 Tâches techniques
 ----------
+
+`auteur de la us` 
 
 </details>
 
@@ -122,6 +124,9 @@ Tâches techniques
 - formulaire de connexion avec deux champs texte (email et mot de passe) et un bouton (connexion) liè à un appel sur l'API
 - lien de redirection vers la page de création de profil
 - flèche en haut à gauche pour un retour en arrière dans la navigation
+
+`Crenier Amaury` 
+
 </details>
 
 ----------
@@ -137,6 +142,8 @@ Acceptation
 
 Tâches techniques
 ----------
+
+`auteur de la us` 
 
 </details>
 
@@ -171,6 +178,8 @@ Tâches techniques
 - Boite rectangulaire affichant les résultat de la recherche
 - Flèche en haut à gauche pour un retour en arrière dans la navigation
 
+`Janssens Florent` 
+
 </details>
 
 ----------
@@ -186,6 +195,8 @@ Acceptation
 
 Tâches techniques
 ----------
+
+`auteur de la us` 
 
 </details>
 
@@ -203,6 +214,8 @@ Acceptation
 Tâches techniques
 ----------
 
+`auteur de la us` 
+
 </details>
 
 ----------
@@ -219,6 +232,8 @@ Acceptation
 Tâches techniques
 ----------
 
+`auteur de la us` 
+
 </details>
 
 ----------
@@ -233,6 +248,8 @@ Acceptation
 
 Tâches techniques
 ----------
+
+`auteur de la us` 
 
 </details>
 
@@ -250,6 +267,8 @@ Acceptation
 Tâches techniques
 ----------
 
+`auteur de la us` 
+
 </details>
 
 ----------
@@ -266,6 +285,8 @@ Acceptation
 Tâches techniques
 ----------
 
+`auteur de la us` 
+
 </details>
 
 ----------
@@ -281,6 +302,8 @@ Acceptation
 
 Tâches techniques
 ----------
+
+`auteur de la us` 
 
 </details>
 
