@@ -34,8 +34,7 @@ Pour chaque résultat, le nom de l’oiseau, une photo et une brève description
 <p>En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur cette espèce.
 Sur cette page, il aura accès à une plus grande photo, le nom de l’oiseau en français, le nom en latin et une plus longue description de celui-ci.</p>
 <h3>Acceptation</h3>
-Etant donné que le nom de l’espèce écris dans le champs de recherche correspond bien à une espèce existante, alors le/les résultats sont affichés sur cette page.
-
+Etant donné que le nom de l’espèce écris dans le champs de recherche correspond bien à une espèce existante, alors le/les résultats sont affichés sur cette page.<br><br>
 Etant donné que le nom de l’espèce écris dans le champs de recherche ne correspond à aucun   résultat, alors aucun résultat n’est affiché sur la page.
 <h3>Tâches techniques</h3>
 
