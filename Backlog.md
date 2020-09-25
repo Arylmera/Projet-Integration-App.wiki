@@ -31,6 +31,8 @@ Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de créat
 En cliquant sur l'icone de recherche en bas de l’application dans la bar de navigation tout à  gauche , l'utilisateur est redirigé sur une page de recherche qui l'invite à entrer un mot clé qui correspond au nom de l’espèce. En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présenté l’une à la suite de l’autre dans le cas ou l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
 Si l’utilisateur recherche une espèce en tapant l’entièreté du nom de celle-ci , alors aucun ou un seul résultat lui sera proposé en fonction de l’existence ou non de cette espèce d’oiseau.
 Pour chaque résultat, le nom de l’oiseau, une photo et une brève description de celui-ci devra lui être présenté.
+En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur cette espèce.
+Sur cette page, il aura accès à une plus grande photo, le nom de l’oiseau en français, le nom en latin et une plus longue description de celui-ci.
 <h3>Acceptation</h3>
 
 
