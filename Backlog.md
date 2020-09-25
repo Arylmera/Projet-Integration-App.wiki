@@ -24,13 +24,14 @@ Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de créat
 </p>
 </details>
 <details><summary>6. Statistiques</summary><p>En tant qu'utilisateur j'ai accès à un résumé de mes données.</p></details>
-7. En tant qu'utilisateur je veux pouvoir voir le détail de mes données une par une.
-8. En tant qu'utilisateur je peux obtenir les informations d'une espèce précise.
-9. En tant qu'utilisateur je peux accéder aux informations depuis le web.
-10. En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
-11. En tant qu'utilisateur je dois pouvoir me connecter a mon capteur.
-12. En tant qu'utilisateur je souhaite pouvoir donner un nom a mon capteur.
-13. En tant qu'utilisateur je souhaite synchroniser mon capteur avec mon application.
+<details><summary>7. Recherche</summary><p>En tant qu'utilisateur je dois avoir accès à un champs de recherche.</p></details>
+8. En tant qu'utilisateur je veux pouvoir voir le détail de mes données une par une.
+9. En tant qu'utilisateur je peux obtenir les informations d'une espèce précise.
+10. En tant qu'utilisateur je peux accéder aux informations depuis le web.
+11. En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
+12. En tant qu'utilisateur je dois pouvoir me connecter a mon capteur.
+13. En tant qu'utilisateur je souhaite pouvoir donner un nom a mon capteur.
+14. En tant qu'utilisateur je souhaite synchroniser mon capteur avec mon application.
 <h1>Technical stories :</h1> 
 1. Base de données
 2. API
