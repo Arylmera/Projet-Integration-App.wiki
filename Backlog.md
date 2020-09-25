@@ -37,9 +37,9 @@ Sur cette page, il aura accès à une plus grande photo, le nom de l’oiseau en
 Etant donné que le nom de l’espèce écris dans le champs de recherche correspond bien à une espèce existante, alors le/les résultats sont affichés sur cette page.<br><br>
 Etant donné que le nom de l’espèce écris dans le champs de recherche ne correspond à aucun   résultat, alors aucun résultat n’est affiché sur la page.
 <h3>Tâches techniques</h3>
-* Champs text de recherche liè à un appel sur l'API
-* Boite rectangulaire affichant les résultat de la recherche
-* Flèche en haut à gauche pour un retour en arrière dans la navigation
+* Champs text de recherche liè à un appel sur l'API <br>
+* Boite rectangulaire affichant les résultat de la recherche <br>
+* Flèche en haut à gauche pour un retour en arrière dans la navigation <br>
 </p>
 </details>
 </p>
