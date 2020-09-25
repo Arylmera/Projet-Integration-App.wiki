@@ -24,13 +24,20 @@ Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de créat
 </p>
 </details>
 <details><summary>6. Statistiques</summary><p>En tant qu'utilisateur j'ai accès à un résumé de mes données.</p></details>
-<details><summary>7. Recherche</summary><p>En tant qu'utilisateur je dois avoir accès à un champs de recherche.</p></details>
+<details><summary>7. Recherche </summary>
 <p>
+<br>En tant qu'utilisateur je dois avoir accès à un champs de recherche.<br>
 <h3>Description</h3>
-
+En cliquant sur l'icone de recherche en bas de l’application dans la bar de navigation tout à  gauche , l'utilisateur est redirigé sur une page de recherche qui l'invite à entrer un mot clé qui correspond au nom de l’espèce. En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présenté l’une à la suite de l’autre dans le cas ou l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
+Si l’utilisateur recherche une espèce en tapant l’entièreté du nom de celle-ci , alors aucun ou un seul résultat lui sera proposé en fonction de l’existence ou non de cette espèce d’oiseau.
+Pour chaque résultat, le nom de l’oiseau, une photo et une brève description de celui-ci devra lui être présenté.
 <h3>Acceptation</h3>
 
+
 <h3>Tâches techniques</h3>
+
+</p>
+</details>
 </p>
 8. En tant qu'utilisateur je veux pouvoir voir le détail de mes données une par une.
 9. En tant qu'utilisateur je peux obtenir les informations d'une espèce précise.
