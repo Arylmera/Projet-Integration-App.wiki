@@ -25,6 +25,13 @@ Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de créat
 </details>
 <details><summary>6. Statistiques</summary><p>En tant qu'utilisateur j'ai accès à un résumé de mes données.</p></details>
 <details><summary>7. Recherche</summary><p>En tant qu'utilisateur je dois avoir accès à un champs de recherche.</p></details>
+<p>
+<h3>Description</h3>
+
+<h3>Acceptation</h3>
+
+<h3>Tâches techniques</h3>
+</p>
 8. En tant qu'utilisateur je veux pouvoir voir le détail de mes données une par une.
 9. En tant qu'utilisateur je peux obtenir les informations d'une espèce précise.
 10. En tant qu'utilisateur je peux accéder aux informations depuis le web.
