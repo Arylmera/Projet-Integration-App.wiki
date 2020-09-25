@@ -33,6 +33,8 @@ Tâches techniques
 - Mise en place d'un menu en bas d'application
 - Mise en place d'une bannière en haut d'application
 
+`Lemer Guillaume`
+
 </details>
 
 ----------
@@ -58,6 +60,8 @@ Tâches techniques
 - Mise en place de la page se profil
 - Mise en place d'une image de profile
 - Mise en place des champs textes
+
+`Lemer Guillaume`
 
 </details>
 
