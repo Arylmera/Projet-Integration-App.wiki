@@ -74,7 +74,25 @@ Tâches techniques
 </details>
 
 ----------
-#### `US4` En tant qu'utilisateur je veux avoir un onglet pour accéder a mon profil.
+#### `US4` En tant qu'utilisateur j'ai accès à ma page historique contenant mes données.
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+
+Acceptation
+----------
+
+Tâches techniques
+----------
+
+`auteur de la us` 
+
+</details>
+
+----------
+#### `US5` En tant qu'utilisateur je veux avoir un onglet pour accéder a mon profil.
 <details>
 <summary> Detail </summary>
 
@@ -102,7 +120,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US5` En tant qu'utilisateur je dois pouvoir créer un profil.
+#### `US6` En tant qu'utilisateur je dois pouvoir créer un profil.
 <details>
 <summary> Detail </summary>
 
@@ -120,7 +138,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US6` En tant qu'utilisateur je veux pouvoir me connecter dans mon application.
+#### `US7` En tant qu'utilisateur je veux pouvoir me connecter dans mon application.
 <details>
 <summary> Detail </summary>
 
@@ -149,7 +167,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US7` En tant qu'utilisateur je veux pourvoir modifier mon profil.
+#### `US8` En tant qu'utilisateur je veux pourvoir modifier mon profil.
 <details>
 <summary> Detail </summary>   
 
@@ -167,7 +185,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US8` En tant qu'utilisateur j'ai accès sur la page paramètres aux info de mon capteur.
+#### `US9` En tant qu'utilisateur j'ai accès sur la page paramètres aux info de mon capteur.
 <details>
 <summary> Detail </summary>
 
@@ -185,7 +203,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US9` En tant qu'utilisateur je peux exécuter une recherche sur les oiseaux.
+#### `US10` En tant qu'utilisateur je peux exécuter une recherche sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -203,7 +221,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US10` En tant qu'utilisateur je dois avoir accès à un champs de recherche sur les oiseaux.
+#### `US11` En tant qu'utilisateur je dois avoir accès à un champs de recherche sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -238,7 +256,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US11` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
+#### `US12` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
 <details>
 <summary> Detail </summary>
 
@@ -256,25 +274,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US13` En tant qu'utilisateur je peux obtenir des Tips sur les oiseaux.
-<details>
-<summary> Detail </summary>
-
-Description
-----------
-
-Acceptation
-----------
-
-Tâches techniques
-----------
-
-`auteur de la us` 
-
-</details>
-
-----------
-#### `US14` En tant qu'utilisateur j'ai accès à ma page historique contenant mes données.
+#### `US14` En tant qu'utilisateur je peux obtenir des Tips sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -346,7 +346,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US17` En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
+#### `US18` En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
 <details> 
 <summary> Detail </summary>
 
@@ -364,7 +364,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US18` En tant qu'utilisateur je peux accéder aux informations depuis le web.
+#### `US19` En tant qu'utilisateur je peux accéder aux informations depuis le web.
 <details>
 <summary> Detail </summary>
 
