@@ -210,24 +210,6 @@ Tâches techniques
 Description
 ----------
 
-Acceptation
-----------
-
-Tâches techniques
-----------
-
-`auteur de la us` 
-
-</details>
-
-----------
-#### `US11` En tant qu'utilisateur je dois avoir accès à un champs de recherche sur les oiseaux.
-<details>
-<summary> Detail </summary>
-
-Description
-----------
-
 En cliquant sur l'icone de recherche en bas de l’application dans la bar de navigation tout à  gauche ,
 l'utilisateur est redirigé sur une page de recherche qui l'invite à entrer un mot clé qui correspond au nom de l’espèce.
 En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présenté l’une à la suite de l’autre dans le cas ou l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
@@ -256,7 +238,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US12` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
+#### `US11` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
 <details>
 <summary> Detail </summary>
 
@@ -274,7 +256,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US14` En tant qu'utilisateur je peux obtenir des Tips sur les oiseaux.
+#### `US12` En tant qu'utilisateur je peux obtenir des Tips sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -292,7 +274,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US15` En tant qu'utilisateur je peux voir un résumé de mes données.
+#### `US13` En tant qu'utilisateur je peux voir un résumé de mes données.
 <details>
 <summary> Detail </summary>
 
@@ -310,7 +292,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US16` En tant qu'utilisateur je souhaite pouvoir personnaliser mon capteur.
+#### `US14` En tant qu'utilisateur je souhaite pouvoir personnaliser mon capteur.
 <details>
 <summary> Detail </summary>
 
@@ -328,7 +310,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US17` En tant qu'utilisateur je veux pourvoir récupérer mon profil si il est perdu.
+#### `US15` En tant qu'utilisateur je veux pourvoir récupérer mon profil si il est perdu.
 <details>
 <summary> Detail </summary>   
 
@@ -346,7 +328,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US18` En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
+#### `US16` En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
 <details> 
 <summary> Detail </summary>
 
@@ -364,7 +346,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US19` En tant qu'utilisateur je peux accéder aux informations depuis le web.
+#### `US17` En tant qu'utilisateur je peux accéder aux informations depuis le web.
 <details>
 <summary> Detail </summary>
 
