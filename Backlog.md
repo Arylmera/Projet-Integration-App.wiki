@@ -38,7 +38,43 @@ Tâches techniques
 </details>
 
 ----------
-#### `US2` En tant qu'utilisateur je veux avoir un onglet pour accéder a mon profil.
+#### `US2` En tant qu'utilisateur je possède un capteur qui enregistre le chant des oiseaux.
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+
+Acceptation
+----------
+
+Tâches techniques
+----------
+
+`auteur de la us` 
+
+</details>
+
+----------
+#### `US3` En tant qu'utilisateur je dois pouvoir me connecter a mon capteur.
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+
+Acceptation
+----------
+
+Tâches techniques
+----------
+
+`auteur de la us` 
+
+</details>
+
+----------
+#### `US4` En tant qu'utilisateur je veux avoir un onglet pour accéder a mon profil.
 <details>
 <summary> Detail </summary>
 
@@ -66,7 +102,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US3` En tant qu'utilisateur je dois pouvoir créer un profil.
+#### `US5` En tant qu'utilisateur je dois pouvoir créer un profil.
 <details>
 <summary> Detail </summary>
 
@@ -84,7 +120,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US4` En tant qu'utilisateur je veux pouvoir me connecter dans mon application.
+#### `US6` En tant qu'utilisateur je veux pouvoir me connecter dans mon application.
 <details>
 <summary> Detail </summary>
 
@@ -113,7 +149,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US5` En tant qu'utilisateur je veux pourvoir modifier mon profil.
+#### `US7` En tant qu'utilisateur je veux pourvoir modifier mon profil.
 <details>
 <summary> Detail </summary>   
 
@@ -131,7 +167,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US6` En tant qu'utilisateur j'ai accès sur la page paramètres aux info de mon capteur.
+#### `US8` En tant qu'utilisateur j'ai accès sur la page paramètres aux info de mon capteur.
 <details>
 <summary> Detail </summary>
 
@@ -149,7 +185,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US6` En tant qu'utilisateur je peux exécuter une recherche sur les oiseaux.
+#### `US9` En tant qu'utilisateur je peux exécuter une recherche sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -167,7 +203,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US7` En tant qu'utilisateur je dois avoir accès à un champs de recherche sur les oiseaux.
+#### `US10` En tant qu'utilisateur je dois avoir accès à un champs de recherche sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -202,7 +238,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US8` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
+#### `US11` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
 <details>
 <summary> Detail </summary>
 
@@ -220,7 +256,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US9` En tant qu'utilisateur je peux obtenir des Tips sur les oiseaux.
+#### `US13` En tant qu'utilisateur je peux obtenir des Tips sur les oiseaux.
 <details>
 <summary> Detail </summary>
 
@@ -238,7 +274,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US10` En tant qu'utilisateur je possède un capteur qui enregistre le chant des oiseaux.
+#### `US14` En tant qu'utilisateur j'ai accès à ma page historique contenant mes données.
 <details>
 <summary> Detail </summary>
 
@@ -256,7 +292,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US11` En tant qu'utilisateur je dois pouvoir me connecter a mon capteur.
+#### `US15` En tant qu'utilisateur je peux voir un résumé de mes données.
 <details>
 <summary> Detail </summary>
 
@@ -274,7 +310,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US12` En tant qu'utilisateur j'ai accès à ma page historique contenant mes données.
+#### `US16` En tant qu'utilisateur je souhaite pouvoir personnaliser mon capteur.
 <details>
 <summary> Detail </summary>
 
@@ -292,43 +328,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US13` En tant qu'utilisateur je peux voir un résumé de mes données.
-<details>
-<summary> Detail </summary>
-
-Description
-----------
-
-Acceptation
-----------
-
-Tâches techniques
-----------
-
-`auteur de la us` 
-
-</details>
-
-----------
-#### `US14` En tant qu'utilisateur je souhaite pouvoir personnaliser mon capteur.
-<details>
-<summary> Detail </summary>
-
-Description
-----------
-
-Acceptation
-----------
-
-Tâches techniques
-----------
-
-`auteur de la us` 
-
-</details>
-
-----------
-#### `US15` En tant qu'utilisateur je veux pourvoir récupérer mon profil si il est perdu.
+#### `US17` En tant qu'utilisateur je veux pourvoir récupérer mon profil si il est perdu.
 <details>
 <summary> Detail </summary>   
 
@@ -346,7 +346,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US16` En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
+#### `US17` En tant qu'utilisateur je dois pouvoir liée un ou plusieurs capteurs a mon application.
 <details> 
 <summary> Detail </summary>
 
@@ -364,7 +364,7 @@ Tâches techniques
 </details>
 
 ----------
-#### `US17` En tant qu'utilisateur je peux accéder aux informations depuis le web.
+#### `US18` En tant qu'utilisateur je peux accéder aux informations depuis le web.
 <details>
 <summary> Detail </summary>
 
