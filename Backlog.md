@@ -238,20 +238,27 @@ Tâches techniques
 </details>
 
 ----------
-#### `US11` En tant qu'utilisateur je peux accéder les détails d'un oiseau.
+#### `US11` En tant qu'utilisateur je peux accéder aux détails d'un oiseau.
 <details>
 <summary> Detail </summary>
 
 Description
 ----------
+Lorsque l'utilisateur ouvre son application il tombe sur la page d'historique qui lui indique tous les oiseaux que son capteur a entendu/détecté. Il peut à partir de là, cliquer sur un des oiseaux présent dans cette page. Cette action redirigera l'utilisateur vers une page où il y aura une plus ample description de l'oiseau, une photo de meilleure qualité, son nom en français, en latin, des anecdotes et tips sur cette espèce. Ainsi que des conseils pour mieux vivre avec et aider cette espèce. Cette page sera aussi accessible depuis la menu de recherche comme décrit dans la User Stories 10.
 
 Acceptation
 ----------
-
+- Etant donné que l'application est assez de ressources pour en faire une belle description. Claire et complète sans surcharger l'utilisateur d'informations inutiles.
+- Etant donné que l'espèce dont l'utilisateur désir avoir de plus ample information existe dans l'application.
 Tâches techniques
 ----------
+- Page claire et correctement structurée. 
+- photo assez grande que pour voir les particularité physique ou du plumage de l'oiseau.
+- Page séparé en plusieurs partie afin que l'utilisateur sache toujours de quel sujet de l'oiseau l'application parle.
+- Flèche en haut à gauche pour un retour en arrière dans la navigation.
+- Flèche en haut à gauche pour un retour en arrière dans l'historique.
 
-`auteur de la us` 
+`Antoine Grégoire` 
 
 </details>
 
@@ -298,14 +305,24 @@ Tâches techniques
 
 Description
 ----------
-
+Lorsque l'utilisateur ouvre l'application, il perçoit en bas de celle-ci une bar de navigation avec à sa droite un onglet paramètre symboliser par un engrenage en dessous du quel est écrit le mot "paramètre". Lorsque l'utilisateur clique dessus il est redirigé vers une page contenant un rectangle par capteur synchronisé avec le téléphone avec un nom, un sous-titre, une image, un bouton éditer et un bouton pour définir l'image de ce rectangle. Ces rectangles se trouveront dans la moitié supérieur de l'écran. Dans la moitié inferieur de l'écran se trouveront différents boutons switchs autorisant ou non différentes choses tels que par exemple le partage de données avec d'autres utilisateurs qui pourraient captés le boitier.
 Acceptation
 ----------
-
+- Etant donné que l'utilisateur à bien en sa possession au moins un boitier.
+- Etant donné que l'utilisateur est bien connecter au boitier lorsque il veut effectuer des modification effective sur le boitier.
 Tâches techniques
 ----------
+- Faire en sorte que le boitier à chaque connexion avec le téléphone se synchronise bien sur les mise à jour des ces données par l'utilisateur.
+- l'application doit avoir accès à la caméra et à la galerie du téléphone pour changer la photo de profil du boitier.
+- Mise en place des Boutons switchs
+- Mise en place des rectangles à l'écran pour chaque boitiers différents
+- Mise en place du nom du boitier dans le rectangle correspondant et affichage.
+- Mise en place du sous-titre du boitier dans le rectangle correspondant et affichage.
+- Mise en place des boutons de modification de nom et d'image pour chaque rectangle et affichage.
+- Mise en place de la photo de profil dans le rectangle correspondant et affichage.
+- Flèche en haut à gauche pour un retour en arrière dans l'application.
 
-`auteur de la us` 
+`Antoine Grégoire` 
 
 </details>
 
