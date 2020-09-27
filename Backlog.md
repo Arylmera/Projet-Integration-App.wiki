@@ -305,7 +305,8 @@ Tâches techniques
 
 Description
 ----------
-Lorsque l'utilisateur ouvre l'application, il perçoit en bas de celle-ci une bar de navigation avec à sa droite un onglet paramètre symboliser par un engrenage en dessous du quel est écrit le mot "paramètre". Lorsque l'utilisateur clique dessus il est redirigé vers une page contenant un rectangle par capteur synchronisé avec le téléphone avec un nom, un sous-titre, une image, un bouton éditer et un bouton pour définir l'image de ce rectangle. Ces rectangles se trouveront dans la moitié supérieur de l'écran. Dans la moitié inferieur de l'écran se trouveront différents boutons switchs autorisant ou non différentes choses tels que par exemple le partage de données avec d'autres utilisateurs qui pourraient captés le boitier.
+Lorsque l'utilisateur ouvre l'application, il perçoit en bas de celle-ci une bar de navigation avec à sa droite un onglet paramètre symboliser par un engrenage en dessous du quel est écrit le mot paramètre. Lorsque l'utilisateur clique dessus il est redirigé vers une page contenant un rectangle par capteur synchronisé avec le téléphone avec un nom, un sous-titre, une image, un bouton éditer et un bouton pour définir l'image de ce rectangle. Ces rectangles se trouveront dans la moitié supérieur de l'écran. Dans la moitié inferieur de l'écran se trouveront différents boutons switchs autorisant ou non différentes choses tels que par exemple le partage de données avec d'autres utilisateurs qui pourraient captés le boitier.
+
 Acceptation
 ----------
 - Etant donné que l'utilisateur à bien en sa possession au moins un boitier.
