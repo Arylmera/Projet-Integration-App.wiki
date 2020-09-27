@@ -10,3 +10,5 @@
 # Application mobile : 
 
 - https://openclassrooms.com/fr/courses/4902061-developpez-une-application-mobile-react-native/4902068-decouvrez-le-developpement-mobile-actuel
+- https://reactnative.dev/
+- https://github.com/vhpoet/react-native-styling-cheat-sheet#view
