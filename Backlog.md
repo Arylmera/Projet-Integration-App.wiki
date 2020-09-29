@@ -43,7 +43,7 @@ Tâches techniques
 <summary> Detail </summary>
 
 Description
-----------
+Le boîtier électronique (type Raspberry Pi) doit être capable grâce à un système de captation de son (type micro externe) d’enregistrer les sont ambiant et de pouvoir faire un traitement de signal sur la bande sonore dans le but de transférer à l’application le résultat des différentes espèces captées.
 
 Acceptation
 ----------
