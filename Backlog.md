@@ -50,6 +50,9 @@ Le boîtier électronique (type Raspberry Pi) doit être capable grâce à un sy
 Acceptation
 ----------
 
+- Étant donné que mon capteur est allumé et opérationnel, il capte les song ambiant et effectue un traitement de signal sur celui-ci.
+- Étant donné qu’un traitement de signal a été effectué sur la bande sonore, je capteur est en mesure de fournir des données exploitable par une app des différentes espèces captées.
+
 Tâches techniques
 ----------
 
