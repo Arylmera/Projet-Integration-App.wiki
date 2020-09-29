@@ -88,11 +88,21 @@ Tâches techniques
 Description
 ----------
 
+En cliquant sur l'icone historique en bas de l’application dans la bar de navigation tout à  gauche , l'utilisateur est redirigé sur une page historique. Sur cette page, l'utilisateur auras la possibilité de voir les différentes espèces captées récemment et d'avoir un historique sur ces dernières. 
+Dans l’historique des espèces captées , le nom de l’oiseau, une photo et une brève description de celui-ci devra lui être présenté.
+En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur cette espèce.
+Sur cette page, il aura accès à une plus grande photo, le nom de l’oiseau en français, le nom en latin et une plus longue description de celui-ci.
+
 Acceptation
 ----------
 
+- Étant donné que j'ai plusieurs espèces d'oiseaux captées, je dois pouvoir avoir un historique de ces dernières.
+
 Tâches techniques
 ----------
+
+- boite rectangulaire affichant les résultat de la recherche
+- flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `auteur de la us` 
 
