@@ -217,7 +217,7 @@ Tâches techniques
 Description
 ----------
 
-En cliquant sur l'icone de recherche en bas de l’application dans la bar de navigation tout à  gauche ,
+En cliquant sur l'icone de recherche en bas de l’application dans la bar de navigation,
 l'utilisateur est redirigé sur une page de recherche qui l'invite à entrer un mot clé qui correspond au nom de l’espèce.
 En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présenté l’une à la suite de l’autre dans le cas ou l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
 
