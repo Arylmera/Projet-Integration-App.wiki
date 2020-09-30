@@ -150,13 +150,21 @@ Tâches techniques
 Description
 ----------
 
+En cliquant sur l'icone de profil en haut à droite de l'interface,
+l'utilisateur est redirigé sur une page de connexion. En dessous du bouton de connexion et des champs texte de l'email et du mot de passe un lien est disponible pour la création d'un nouveau profil. En cliquant sur celui-ci je suis dirigé sur une page de création de profil me demandant de renseigner dans différents champs texte un email, un mot de passe, un prénom et un nom. Un bouton inscription est disponible en bas de la page pour valider les informations et créer un compte lié à l'adresse email de l'utilisateur.
+Une flèche en haut à gauche permet le retour en arrière à tout moment.
+
 Acceptation
 ----------
+- Etant donné que j'ai fourni les informations nécessaires et qu'aucun compte lié à cette adresse email existe lorsque je valide l'inscription alors je redirigé vers ma page profil et mon compte utilisateur est créé.
+- Etant donné que j'ai fourni les informations nécessaires mais que l'adresse email est déjà liée à un compte alors la page se rafraichi et je suis invité à entrer à nouveau des informations valables pour la création d'un nouveau compte.
 
 Tâches techniques
 ----------
+- Création du formulaire avec les champs texte (nom, prénom, email, mot de passe) et le bouton inscription
+- flèche en haut à gauche pour un retour en arrière dans la navigation
 
-`auteur de la us`
+`Crenier Amaury`
 
 </details>
 
