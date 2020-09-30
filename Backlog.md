@@ -267,6 +267,7 @@ Acceptation
 ----------
 - Etant donné que l'application est assez de ressources pour en faire une belle description. Claire et complète sans surcharger l'utilisateur d'informations inutiles.
 - Etant donné que l'espèce dont l'utilisateur désir avoir de plus ample information existe dans l'application.
+
 Tâches techniques
 ----------
 - Page claire et correctement structurée. 
@@ -328,6 +329,7 @@ Acceptation
 ----------
 - Etant donné que l'utilisateur à bien en sa possession au moins un boitier.
 - Etant donné que l'utilisateur est bien connecter au boitier lorsque il veut effectuer des modification effective sur le boitier.
+
 Tâches techniques
 ----------
 - Faire en sorte que le boitier à chaque connexion avec le téléphone se synchronise bien sur les mise à jour des ces données par l'utilisateur.
