@@ -108,7 +108,7 @@ Tâches techniques
 ----------
 A définir ...
 
-`Jean Cornil` 
+`Cornil Jean` 
 
 </details>
 
