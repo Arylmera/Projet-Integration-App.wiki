@@ -402,31 +402,6 @@ Tâches techniques
 ----------
 # Technical stories : 
 
-#### `TS0` En tant qu'utilisateur je peux naviguer dans mon application.
-<details>
-<summary> Detail </summary>
-
-Description
-----------
-Lorsque je suis sur mon application, je suis en mesure de me déplacer sur chacune des pages voulues par des click sur des boutons de navigation
-
-Acceptation
-----------
-
-- Etant donnée que j'ouvre mon application, je vois les accès
-- Etant donnée que je click sur un bouton je change de page
-
-Tâches techniques
-----------
-
-- Mise en place du corps de l'application
-- Mise en place des différentes vues
-- Mise en place de la navigation entre les vues
-
-`Lemer Guillaume` 
-
-</details>
-
 1. Base de données
 2. API
 3. Capteur
