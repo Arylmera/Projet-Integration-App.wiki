@@ -106,8 +106,9 @@ Acceptation
 
 Tâches techniques
 ----------
+A définir ...
 
-`auteur de la us` 
+`Jean Cornil` 
 
 </details>
 
