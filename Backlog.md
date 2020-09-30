@@ -70,8 +70,13 @@ A définir ...
 Description
 ----------
 
+Le boîtier électronique (type Raspberry Pi) doit me permettre de me connecter á mon capteur (type micro externe) pour pouvoir en utiliser les données.
+
 Acceptation
 ----------
+
+- Etant donné que je veux veux traiter les signaux que mon capteur récupère, je dois pouvoir me connecter á celui-ci.
+- Etant donné que mon capteur est connecté, je dois pouvoir communiquer avec celui-ci
 
 Tâches techniques
 ----------
