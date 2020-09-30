@@ -1,7 +1,5 @@
 # Users stories : 
 
-
-----------
 #### `US0` En tant qu'utilisateur je peux naviguer dans mon application.
 <details>
 <summary> Detail </summary>
