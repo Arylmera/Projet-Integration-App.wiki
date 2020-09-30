@@ -58,7 +58,7 @@ Tâches techniques
 
 A définir ...
 
-`auteur de la us` 
+`Florent Janssens ` 
 
 </details>
 
@@ -104,7 +104,7 @@ Tâches techniques
 - boite rectangulaire affichant les résultat de la recherche
 - flèche en haut à gauche pour un retour en arrière dans la navigation
 
-`auteur de la us` 
+`Florent Janssens` 
 
 </details>
 
