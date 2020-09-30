@@ -133,7 +133,7 @@ Acceptation
 Tâches techniques
 ----------
 
-- boite rectangulaire affichant les résultat de la recherche
+- boite rectangulaire affichant l'historique des espèces captées 
 - flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `Florent Janssens` 
