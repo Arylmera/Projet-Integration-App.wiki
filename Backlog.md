@@ -13,18 +13,18 @@ Il possède un menu en bas de son écran lui permettant de naviguer vers les pag
 - Recherche
 - Historique
 - Tips
-- Pramètres
+- Paramètres
 
-par simple click sur leurs icônes respectives.
-De plus, en haut de son écran, son icône se profile et affiché 
-( ou une icône temporaire dans le cas contraire) lui permettant par click sur celui-ci d'arriver sur la page se sont profilé.
+par un simple clic sur leur icône respective.
+De plus, en haut de son écran, son icône de profile est affichée 
+(ou une icône temporaire dans le cas contraire) lui permettant par un clique sur celle-ci d'arriver sur la page de son profil.
 
 Acceptation
 ----------
 
 - Étant donnée que je lance mon application, j'arrive directement sur la page statistique.
-- Étant donnée que j'ai click sur une icône, je suis redirigé vers sa page.
-- Étant donnée que je click sur mon profil, j'arrive sur la page de mon profil.
+- Étant donnée que j'ai cliqué sur une icône, je suis redirigé vers sa page.
+- Étant donnée que je clique sur mon profil, j'arrive sur la page de mon profil.
 
 Tâches techniques
 ----------
@@ -45,13 +45,13 @@ Tâches techniques
 Description
 ----------
 
-Le boîtier électronique (type Raspberry Pi) doit être capable grâce à un système de captation de son (type micro externe) d’enregistrer les sont ambiant et de pouvoir faire un traitement de signal sur la bande sonore dans le but de transférer à l’application le résultat des différentes espèces captées.
+Le boîtier électronique (type Raspberry Pi) doit être capable grâce à un système de captation du son (type micro externe) d’enregistrer les sons ambiants et de pouvoir faire un traitement de signal sur la bande sonore dans le but de transférer à l’application le résultat des différentes espèces d'oiseaux captées.
 
 Acceptation
 ----------
 
-- Étant donné que mon capteur est allumé et opérationnel, il capte les songs ambiants et effectue un traitement de signal sur ceux-ci.
-- Étant donné qu’un traitement de signal a été effectué sur la bande sonore, je capteur est en mesure de fournir des données exploitable par une app des différentes espèces captées.
+- Étant donné que mon capteur est allumé et opérationnel, il capte les sons ambiants et effectue un traitement de signal sur ceux-ci.
+- Étant donné qu’un traitement de signal a été effectué sur la bande sonore, le capteur est en mesure de fournir des données exploitables par une app des différentes espèces captées.
 
 Tâches techniques
 ----------
@@ -70,17 +70,16 @@ A définir ...
 Description
 ----------
 
-Le boîtier électronique (type Raspberry Pi) doit me permettre de me connecter á mon capteur (type micro externe) pour pouvoir en utiliser les données.
+Lorsque l'utilisateur met en place un capteur il doit pouvoir le lier à son application et donc à son compte utilisateur.
 
 Acceptation
 ----------
-
-- Etant donné que je veux veux traiter les signaux que mon capteur récupère, je dois pouvoir me connecter á celui-ci.
-- Etant donné que mon capteur est connecté, je dois pouvoir communiquer avec celui-ci
+- Etant donné que mon capteur est allumé lorsque je le lie à mon application alors le capteur apparait dans la catégorie mes capteurs de la page paramètres.
+- Etant donné que mon capteur est lié à l'utilisateur alors l'application peut recevoir les données de celui-ci.
 
 Tâches techniques
 ----------
-A définir ...
+- Communication entre le capteur et l'application
 
 `Cornil Jean` 
 
@@ -94,21 +93,19 @@ A définir ...
 Description
 ----------
 
-En cliquant sur l'icone historique en bas de l’application dans la bar de navigation tout à  gauche , l'utilisateur est redirigé sur une page historique. Sur cette page, l'utilisateur auras la possibilité de voir les différentes espèces captées récemment et d'avoir un historique sur ces dernières. 
-Dans l’historique des espèces captées , le nom de l’oiseau, une photo et une brève description de celui-ci devra lui être présenté.
-En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur cette espèce.
-Sur cette page, il aura accès à une plus grande photo, le nom de l’oiseau en français, le nom en latin et une plus longue description de celui-ci.
+En cliquant sur l'icone historique en bas de l’application dans la barre de navigation, l'utilisateur est redirigé sur une page historique. Sur cette page, l'utilisateur aura la possibilité de voir les différentes espèces captées récemment et d'avoir un historique sur ces dernières. 
+Dans l’historique des espèces captées le nom de l’oiseau, la date ainsi que la position géographiquesont renseignés.
+En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur l'espèce selectionnée via la page de détails des oiseaux.
 
 Acceptation
 ----------
-
-- Étant donné que j'ai plusieurs espèces d'oiseaux captées, je dois pouvoir avoir un historique de ces dernières.
+- Étant donné que mon capteur a enregistré des oiseaux lorsque je me rend sur la page historique alors une liste s'affiche avec le résultat de détection d'oiseau du capteur.
 
 Tâches techniques
 ----------
 
-- boite rectangulaire affichant l'historique des espèces captées 
-- flèche en haut à gauche pour un retour en arrière dans la navigation
+- Liste ordonnée par date présentant l'historique
+- Flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `Florent Janssens` 
 
@@ -122,9 +119,7 @@ Tâches techniques
 Description
 ----------
 
-Quand je click sur mon icône de profil, je veux pouvoir accéder à la page de mon profil.
-
-Reprenant mon image de profil,mon nom d'utilisateur et mes informations personnelles que j'ai de la rentrée lors de mon inscription.
+Quand je clique sur mon icône de profil, je veux pouvoir accéder à la page de mon profil reprenant mon image de profil, mon nom d'utilisateur et mes informations personnelles que j'ai rentré lors de mon inscription.
 
 Acceptation
 ----------
@@ -205,13 +200,15 @@ Tâches techniques
 Description
 ----------
 
+Sur la page profil je peux modifier les informations liée à mon compte utilisateur tel que mon mot de passe, ma photo de profil, mon adresse email, ...
+
 Acceptation
 ----------
 
 Tâches techniques
 ----------
 
-`auteur de la us` 
+`Crenier Amaury` 
 
 </details>
 
@@ -241,27 +238,24 @@ Tâches techniques
 Description
 ----------
 
-En cliquant sur l'icone de recherche en bas de l’application dans la bar de navigation,
+En cliquant sur l'icone de recherche en bas de l’application dans la barre de navigation,
 l'utilisateur est redirigé sur une page de recherche qui l'invite à entrer un mot clé qui correspond au nom de l’espèce.
-En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présenté l’une à la suite de l’autre dans le cas ou l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
+En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présentés l’un à la suite de l’autre dans le cas où l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
 
-Si l’utilisateur recherche une espèce en tapant l’entièreté du nom de celle-ci , alors aucun ou un seul résultat lui sera proposé en fonction de l’existence ou non de cette espèce d’oiseau.
+Si l’utilisateur recherche une espèce en entrant l’entièreté du nom de celle-ci , alors aucun ou un seul résultat lui sera proposé en fonction de l’existence ou non de cette espèce d’oiseau.
 Pour chaque résultat, le nom de l’oiseau, une photo et une brève description de celui-ci devra lui être présenté.
 
 En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur cette espèce.
-Sur cette page, il aura accès à une plus grande photo, le nom de l’oiseau en français, le nom en latin et une plus longue description de celui-ci.
 
 Acceptation
 ----------
-
-- Etant donné que le nom de l’espèce écris dans le champs de recherche correspond bien à une espèce existante, alors le/les résultats sont affichés sur cette page.
-- Etant donné que le nom de l’espèce écris dans le champs de recherche ne correspond à aucun résultat, alors aucun résultat n’est affiché sur la page.
+- Etant donné que le nom de l’espèce écrit dans le champ de recherche correspond bien à une espèce existante, alors le ou les résultats sont affichés sur cette page.
+- Etant donné que le nom de l’espèce écrit dans le champ de recherche ne correspond à aucun résultat, alors aucun résultat n’est affiché sur la page.
 
 Tâches techniques
 ----------
-
-- Champs text de recherche liè à un appel sur l'API
-- Boite rectangulaire affichant les résultat de la recherche
+- Champ texte de recherche liè à un appel sur l'API
+- Liste affichant les résultats de la recherche
 - Flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `Janssens Florent` 
@@ -275,20 +269,18 @@ Tâches techniques
 
 Description
 ----------
-Lorsque l'utilisateur ouvre son application il tombe sur la page d'historique qui lui indique tous les oiseaux que son capteur a entendu/détecté. Il peut à partir de là, cliquer sur un des oiseaux présent dans cette page. Cette action redirigera l'utilisateur vers une page où il y aura une plus ample description de l'oiseau, une photo de meilleure qualité, son nom en français, en latin, des anecdotes et tips sur cette espèce. Ainsi que des conseils pour mieux vivre avec et aider cette espèce. Cette page sera aussi accessible depuis la menu de recherche comme décrit dans la User Stories 10.
+Via la page historique ou recherche, l'utilisateur peut être redirigé vers une page présentant les oiseaux plus en détails. Pour chaque espèce, la page affiche une description spécifique.
 
 Acceptation
 ----------
-- Etant donné que l'application est assez de ressources pour en faire une belle description. Claire et complète sans surcharger l'utilisateur d'informations inutiles.
-- Etant donné que l'espèce dont l'utilisateur désir avoir de plus ample information existe dans l'application.
+- Etant donné que j'ai cliqué sur une ligne de l'historique alors je suis redirigé vers la page avec les détails de l'espèce correspondante.
+-  Etant donné que j'ai cliqué sur une ligne des résultats de recherche lorsque je suis sur la page recherche alors je suis redirigé vers la page avec les détails de l'espèce correspondante.
 
 Tâches techniques
 ----------
-- Page claire et correctement structurée. 
-- photo assez grande que pour voir les particularité physique ou du plumage de l'oiseau.
-- Page séparé en plusieurs partie afin que l'utilisateur sache toujours de quel sujet de l'oiseau l'application parle.
-- Flèche en haut à gauche pour un retour en arrière dans la navigation.
-- Flèche en haut à gauche pour un retour en arrière dans l'historique.
+- Page reliée à l'API de wikipédia
+- Photo assez grande que pour voir les particularités physiques ou du plumage de l'oiseau
+- Flèche en haut à gauche pour un retour en arrière dans la navigation historique ou recherche en fonction de l'origine de la redirection de départ)
 
 `Antoine Grégoire` 
 
@@ -337,24 +329,17 @@ Tâches techniques
 
 Description
 ----------
-Lorsque l'utilisateur ouvre l'application, il perçoit en bas de celle-ci une bar de navigation avec à sa droite un onglet paramètre symboliser par un engrenage en dessous du quel est écrit le mot paramètre. Lorsque l'utilisateur clique dessus il est redirigé vers une page contenant un rectangle par capteur synchronisé avec le téléphone avec un nom, un sous-titre, une image, un bouton éditer et un bouton pour définir l'image de ce rectangle. Ces rectangles se trouveront dans la moitié supérieur de l'écran. Dans la moitié inferieur de l'écran se trouveront différents boutons switchs autorisant ou non différentes choses tels que par exemple le partage de données avec d'autres utilisateurs qui pourraient captés le boitier.
+Dans la section "Mes Capteurs" de la page paramètres, il est possible de personnaliser en cliquant sur le lien edit des capteurs liés au compte utilisateur. On peut donner un nom au capteur ainsi que lui ajouter une image.
 
 Acceptation
 ----------
-- Etant donné que l'utilisateur à bien en sa possession au moins un boitier.
-- Etant donné que l'utilisateur est bien connecter au boitier lorsque il veut effectuer des modification effective sur le boitier.
+- Etant donné que l'utilisateur a un capteur relié à son compte lorsqu'il va dans la page paramètrealors il a accès au lien edit de celui-ci.
+- Etant donné que l'utilisateur clique sur le lien edit alors il peut modifier le nom et l'image du capteur en question.
 
 Tâches techniques
 ----------
-- Faire en sorte que le boitier à chaque connexion avec le téléphone se synchronise bien sur les mise à jour des ces données par l'utilisateur.
-- l'application doit avoir accès à la caméra et à la galerie du téléphone pour changer la photo de profil du boitier.
-- Mise en place des Boutons switchs
-- Mise en place des rectangles à l'écran pour chaque boitiers différents
-- Mise en place du nom du boitier dans le rectangle correspondant et affichage.
-- Mise en place du sous-titre du boitier dans le rectangle correspondant et affichage.
-- Mise en place des boutons de modification de nom et d'image pour chaque rectangle et affichage.
-- Mise en place de la photo de profil dans le rectangle correspondant et affichage.
-- Flèche en haut à gauche pour un retour en arrière dans l'application.
+- Création du lien edit
+- Flèche en haut à gauche pour un retour en arrière dans l'application
 
 `Antoine Grégoire` 
 
@@ -416,8 +401,33 @@ Tâches techniques
 
 ----------
 # Technical stories : 
+
+#### `TS0` En tant qu'utilisateur je peux naviguer dans mon application.
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+Lorsque je suis sur mon application, je suis en mesure de me déplacer sur chacune des pages voulues par des click sur des boutons de navigation
+
+Acceptation
+----------
+
+- Etant donnée que j'ouvre mon application, je vois les accès
+- Etant donnée que je click sur un bouton je change de page
+
+Tâches techniques
+----------
+
+- Mise en place du corps de l'application
+- Mise en place des différentes vues
+- Mise en place de la navigation entre les vues
+
+`Lemer Guillaume` 
+
+</details>
+
 1. Base de données
 2. API
 3. Capteur
 4. Traitement des signaux
-
