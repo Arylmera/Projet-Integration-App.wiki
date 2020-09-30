@@ -10,4 +10,4 @@ Chaque petit geste compte, en plus d'aider au recensement en général, vous pr�
 **<u>Objectif :</u>** recenser les oiseaux en wallonie et aider à leur préservation<br>
 **<u>Public cible :</u>** particuliers wallons<br>
 **<u>Valeur ajoutée :</u>** permettre une action directe de l'utilisateur adaptée aux besoins des populations réellement présentes dans son environnement proche<br>
-**<u>Technologies intégrées:</u>** Electronique (boitier avec microphone et microcontrôleur, Traitement des signauxet données (reconnaissance du chant d'oiseau dans le bruit et comparaison du signal avec une base de données), développement mobile et web (application mobile, web, API), Base de données.
+**<u>Technologies intégrées:</u>** Electronique (boitier avec microphone et microcontrôleur, Traitement des signaux et données (reconnaissance du chant d'oiseau dans le bruit et comparaison du signal avec une base de données), développement mobile et web (application mobile, web, API), Base de données.
