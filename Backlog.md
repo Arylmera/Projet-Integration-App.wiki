@@ -27,6 +27,7 @@ Tâches techniques
 
 </details>
 
+----------
 #### `US1` En tant qu'utilisateur j'ai accès à une page d'accueil au démarrage de l'application.
 <details>
 <summary> Detail </summary>
