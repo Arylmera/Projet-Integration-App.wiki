@@ -243,7 +243,7 @@ l'utilisateur est redirigé sur une page de recherche qui l'invite à entrer un 
 En dessous de ce champ de recherche, nous avons les résultats correspondant à la recherche présentés l’un à la suite de l’autre dans le cas où l’utilisateur recherche avec un nom commun à plusieurs espèces différentes.
 
 Si l’utilisateur recherche une espèce en entrant l’entièreté du nom de celle-ci , alors aucun ou un seul résultat lui sera proposé en fonction de l’existence ou non de cette espèce d’oiseau.
-Pour chaque résultat, le nom de l’oiseau, une photo et une brève description de celui-ci devra lui être présenté.
+Pour chaque résultat, le nom de l’oiseau et une brève description de celui-ci devra lui être présenté.
 
 En cliquant sur le résultat de la recherche, l’utilisateur est redirigé sur une page présentant plus d’informations sur cette espèce.
 
