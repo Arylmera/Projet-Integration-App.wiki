@@ -15,7 +15,8 @@
 - https://reactnavigation.org/
 - https://devdocs.io/react_native/listview
 
-# API :
+# API Externes:
 
 - https://www.mediawiki.org/wiki/API:REST_API
 - https://en.wikipedia.org/api/rest_v1/#/Page%20content
+- https://en.wikipedia.org/wiki/Special:ApiSandbox#action=query&format=json&prop=info%7Cextracts%7Cpageimages%7Cpageterms%7Cpageprops&titles=bird&callback=&utf8=1&ascii=1&formatversion=2&exintro=1&explaintext=1&exsectionformat=wiki
