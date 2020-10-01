@@ -14,3 +14,7 @@
 - https://github.com/vhpoet/react-native-styling-cheat-sheet#view
 - https://reactnavigation.org/
 - https://devdocs.io/react_native/listview
+
+# API :
+
+- https://www.mediawiki.org/wiki/API:REST_API
