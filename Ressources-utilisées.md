@@ -18,3 +18,4 @@
 # API :
 
 - https://www.mediawiki.org/wiki/API:REST_API
+- https://en.wikipedia.org/api/rest_v1/#/Page%20content
