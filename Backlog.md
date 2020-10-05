@@ -256,7 +256,6 @@ Tâches techniques
 ----------
 - Champ texte de recherche liè à un appel sur l'API
 - Liste affichant les résultats de la recherche
-- Flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `Janssens Florent` 
 
