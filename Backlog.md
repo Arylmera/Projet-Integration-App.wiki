@@ -399,6 +399,30 @@ Tâches techniques
 </details>
 
 ----------
+#### `US18` En tant qu'utilisateur je peux choisir un thème pour mon application
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+Quand je vais dans les paramètres de mon application, un menu déroulant me permet de choisir le theme a appliquer sur mon application.
+
+Acceptation
+----------
+- Menu déroulant dans les paramètres
+- Quand je change de thème dans ce menu, le thème de mon application change
+
+Tâches techniques
+----------
+- 4 thèmes mis en place, 1 par saison
+- Lien de ces thèmes dans les components
+- Menu déroulant dans les paramètres pour le changement de thème
+
+`Lemer Guillaume` 
+
+</details>
+
+----------
 # Technical stories : 
 
 1. Base de données
