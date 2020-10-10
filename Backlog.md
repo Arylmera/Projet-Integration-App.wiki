@@ -8,7 +8,8 @@ Description
 ----------
 
 Lors du lancement de l'application, l'utilisateur arrive sur la page de ces statistiques.
-Il possède un menu en bas de son écran lui permettant de naviguer vers les pages : 
+Elle possède un menu en bas de son écran lui permettant de naviguer vers les pages : 
+
 - Statistiques
 - Recherche
 - Historique
@@ -16,6 +17,9 @@ Il possède un menu en bas de son écran lui permettant de naviguer vers les pag
 - Paramètres
 
 par un simple clic sur leur icône respective.
+Chacun de ces lien possède un icone représentatif de cette page.
+La couleur de la bare inférieur est en inversée lorsque l'utilisateur ce trouve sur la dite page, afin d'avoir une représentation visuelle de sa position dans l'application.
+
 De plus, en haut de son écran, son icône de profile est affichée 
 (ou une icône temporaire dans le cas contraire) lui permettant par un clique sur celle-ci d'arriver sur la page de son profil.
 
@@ -25,6 +29,7 @@ Acceptation
 - Étant donnée que je lance mon application, j'arrive directement sur la page statistique.
 - Étant donnée que j'ai cliqué sur une icône, je suis redirigé vers sa page.
 - Étant donnée que je clique sur mon profil, j'arrive sur la page de mon profil.
+- Quand je suis sur une page, la couleur de sont bouton s'inverse
 
 Tâches techniques
 ----------
