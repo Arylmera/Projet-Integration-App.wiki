@@ -15,6 +15,7 @@
 - https://reactnavigation.org/
 - https://devdocs.io/react_native/listview
 - https://github.com/spencermountain/wtf_wikipedia
+- https://medium.com/react-native-training
 
 # API Externes:
 
