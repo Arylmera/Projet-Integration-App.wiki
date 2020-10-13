@@ -22,3 +22,8 @@
 - https://www.mediawiki.org/wiki/API:REST_API
 - https://en.wikipedia.org/api/rest_v1/#/Page%20content
 - https://en.wikipedia.org/wiki/Special:ApiSandbox#action=query&format=json&prop=info%7Cextracts%7Cpageimages%7Cpageterms%7Cpageprops&titles=bird&callback=&utf8=1&ascii=1&formatversion=2&exintro=1&explaintext=1&exsectionformat=wiki
+
+# TEST:
+
+- https://reactnative.dev/docs/testing-overview
+- https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101
