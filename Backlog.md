@@ -297,6 +297,7 @@ Tâches techniques
 
 Description
 ----------
+En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page tips. Sur cette page, l’utilisateur a la possibilité de voir les différents conseils pour bien s’occuper des oiseaux en fonction des saisons.
 
 Acceptation
 ----------
