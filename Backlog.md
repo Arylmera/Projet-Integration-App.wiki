@@ -435,3 +435,33 @@ Tâches techniques
 2. API
 3. Capteur
 4. Traitement des signaux
+
+#### `US19` En tant qu'utilisateur je veux avoir un site vitrine pour la promotion de mon produit
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+Un site internet contenant toutes les informations sur le produit ainsi que le projet.
+
+
+Acceptation
+----------
+- 
+
+Tâches techniques
+----------
+- Mise en place d'un système de déploiement automatique du site depuis GitHub.
+- Mise en place du site internet.
+
+`Nilens Arnaud` 
+
+</details>
+
+----------
+# Technical stories : 
+
+1. Base de données
+2. API
+3. Capteur
+4. Traitement des signaux
