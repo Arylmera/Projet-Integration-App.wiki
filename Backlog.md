@@ -428,14 +428,6 @@ Tâches techniques
 
 </details>
 
-----------
-# Technical stories : 
-
-1. Base de données
-2. API
-3. Capteur
-4. Traitement des signaux
-
 #### `US19` En tant qu'utilisateur je veux avoir un site vitrine pour la promotion de mon produit
 <details>
 <summary> Detail </summary>
