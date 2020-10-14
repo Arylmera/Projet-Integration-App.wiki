@@ -1,43 +1,23 @@
- [Home](https://github.com/VictoireMichel/Projet_Web_19/wiki)
+ [Home](https://github.com/Arylmera/Projet-Integration-App/wiki)
 ***
-R1. [Cahier des charges](https://github.com/VictoireMichel/Projet_Web_19/wiki/Cahier-des-charges)
+1. [Description initiale](https://github.com/Arylmera/Projet-Integration-App/wiki/Description-initiale)
 ***
-R2. [Users Stories](https://github.com/VictoireMichel/Projet_Web_19/wiki/Users-Stories)
+2. [Backlog](https://github.com/Arylmera/Projet-Integration-App/wiki/Backlog)
 ***
-R3. [Choix Front-end](https://github.com/VictoireMichel/Projet_Web_19/wiki/Front-end)
+3. [Choix techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Choix-techniques)
 ***
-R4. [Choix Back-end](https://github.com/VictoireMichel/Projet_Web_19/wiki/Back-end)
+4. [Aspects sécurité](https://github.com/Arylmera/Projet-Integration-App/wiki/Aspects-s%C3%A9curit%C3%A9)
 ***
-R5. [Architecture](https://github.com/VictoireMichel/Projet_Web_19/wiki/Architecture)
+5. [Méthodologie](https://github.com/Arylmera/Projet-Integration-App/wiki/M%C3%A9thodologie)
 ***
-R6. [Diagramme de classes](https://github.com/VictoireMichel/Projet_Web_19/wiki/Diagramme-de-classes)
+6. [Analyse du produit](https://github.com/Arylmera/Projet-Integration-App/wiki/Analyse-du-produit)
 ***
-R7. [Choix db](https://github.com/VictoireMichel/Projet_Web_19/wiki/Choix-db)
+7. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
 ***
-R8. [Diagramme base de données](https://github.com/VictoireMichel/Projet_Web_19/wiki/Base-de-donn%C3%A9es)
+8. [Schémas techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
 ***
-R9. [API](https://github.com/VictoireMichel/Projet_Web_19/wiki/API)
+9. [Ressources utilisées](https://github.com/Arylmera/Projet-Integration-App/wiki/Ressources-utilis%C3%A9es)
 ***
-R10. [Manuel d'installation](https://github.com/VictoireMichel/Projet_Web_19/wiki/Manuel-d'installation)
-***
-R11. [Liens du Projet](https://github.com/VictoireMichel/Projet_Web_19/wiki/Liens-du-Projet)
-***
-R12. [Coaching](https://github.com/VictoireMichel/Projet_Web_19/wiki/Coaching)
-***
-R13. [Tests](https://github.com/VictoireMichel/Projet_Web_19/wiki/Tests)
-***
-R14. [Sécurité](https://github.com/VictoireMichel/Projet_Web_19/wiki/S%C3%A9curit%C3%A9)
-***
-R15. [Aspects valeurs](https://github.com/VictoireMichel/Projet_Web_19/wiki/Aspects-valeurs)
-***
-R16. [Liens tutos](https://github.com/VictoireMichel/Projet_Web_19/wiki/Liens-tutos)
-***
-R17. [Interactions avec le client](https://github.com/VictoireMichel/Projet_Web_19/wiki/Interactions-avec-le-client)
-***
-R18. [Fonctionnement du groupe](https://github.com/VictoireMichel/Projet_Web_19/wiki/Fonctionnement-du-groupe)
-***
-R19. [Résumé personnel](https://github.com/VictoireMichel/Projet_Web_19/wiki/Résumé-personnel)
-***
-
+10. [Bilan du projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet)
 
 
