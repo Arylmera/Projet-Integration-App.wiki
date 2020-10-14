@@ -301,6 +301,7 @@ En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation
 
 Acceptation
 ----------
+- Etant donné que j'ai cliqué sur tips alors j'ai accès aux différents conseils.
 
 Tâches techniques
 ----------
