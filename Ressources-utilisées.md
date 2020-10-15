@@ -16,7 +16,7 @@
 - https://devdocs.io/react_native/listview
 - https://github.com/spencermountain/wtf_wikipedia
 - https://medium.com/react-native-training
-- https://www.npmjs.com/package/local-storage
+- https://react-native-async-storage.github.io/async-storage/docs/api
 
 # API Externes:
 
