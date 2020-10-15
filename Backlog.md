@@ -261,7 +261,7 @@ Acceptation
 
 Tâches techniques
 ----------
-- Champ texte de recherche liè à un appel sur l'API
+- Champ texte de recherche liè à un appel sur l'API _**/v1/api/oiseaux**_, l'API est mise en place dans des technical stories indépendantes.
 - Liste affichant les résultats de la recherche
 
 `Janssens Florent` 
