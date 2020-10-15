@@ -10,6 +10,7 @@ React Native permet également l’utilisation de composants natif dans notre ap
 
 D’un point de vue du développement, nous sommes assez familier avec JavaScript ce qui nous permet d’être plus efficace lors du développement. De plus, React et React Native possèdent une grande communauté, et une documentations fournie, permettant des recherches efficaces dans le cas ou nous aurions un problème dans notre développement.
 
+# API :
 
 `NodeJS` : Full stack JS, nous voulions acquérir de l'expérience en javascript, langage dont nous connaissions déjà les bases. Le gestionnaire de package "npm" est très facile d'utilisation et très bien fourni. La communauté est très active et cela permet de trouver rapidement des solutions aux problèmes rencontrés.
 # Base de données : 
