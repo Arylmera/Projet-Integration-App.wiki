@@ -190,9 +190,9 @@ Acceptation
     
 Tâches techniques
 ----------
-- formulaire de connexion avec deux champs texte (email et mot de passe) et un bouton (connexion) liè à un appel sur l'API /v1/authentification/connexion, l'API est mise en place dans des Technical stories indépendantes.
+- formulaire de connexion avec deux champs texte (email et mot de passe) et un bouton (connexion) liè à un appel sur l'API _**/v1/authentification/connexion**_, l'API est mise en place dans des Technical stories indépendantes.
 - lien de redirection vers la page de création de profil
-- lien vers "mot de passe oublié" lié à un appel API /v1/authentification/reset, l'API est mise en place dans des Technical stories indépendantes.
+- lien vers "mot de passe oublié" lié à un appel API _**/v1/authentification/reset**_, l'API est mise en place dans des Technical stories indépendantes.
 - flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `Crenier Amaury` 
