@@ -1,4 +1,4 @@
-Afin d'arriver au projet le plus abouti possible nous avons décidé de se baser sur des choix technologiques pour lesquels nous avions déjà les bases nécessaires pour pouvoir aller plus loin de la complexité des fonctioonnalités de notre projet.
+Afin d'arriver au projet le plus abouti possible nous avons décidé de se baser sur des choix technologiques pour lesquels nous avions déjà les bases nécessaires pour pouvoir aller plus loin de la complexité des fonctionnalités de notre projet.
 
 # Application : 
 `React Native` : cross-platforms, gratuit, open-source avec grande communauté, test instantané, flexible. Utilisation des composants natifs ce qui améliore les performances, la fluidité et donne une apparence plus moblie. Permet un aperçu instantanné en reload de développement car écrit en JavaScript qui est non compilé.
