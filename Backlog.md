@@ -177,20 +177,22 @@ Description
 ----------
 En cliquant sur l'icone de profil en haut à droite de l'interface,
 l'utilisateur est redirigé sur une page de connexion qui l'invite à entrer son adresse email 
-et son mot de passe et à cliquer sur le bouton connexion afin d'être connecté avec son profil à l'application.
-En dessous du bouton un lien est disponible pour la création d'un nouveau profil.
-Une flèche en haut à gauche permet le retour en arrière à tout moment.
+et son mot de passe (les caractères sont cachés par des points noirs lorsque le mot de passe est inséré) et à cliquer sur le bouton connexion afin d'être connecté avec son profil à l'application.
+En dessous du bouton un lien est disponible pour la création d'un nouveau profil ainsi qu'un lien pour le reset du mot de passe d'un compte existant.
+
     
 Acceptation
 ----------
 - Etant donné que mon adresse email et mon mot de passe sont validés lorsque que je clique sur le bouton connexion alors je suis redirigé sur la page de profil.
 - Etant donné que mon adresse mail et/ou mon mot de passe ne sont pas validés lorsque je clique sur le bouton connexion alors la page est rafraichie et je suis invité à entrer à nouveau mes informations.
 - Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de création d'un nouveau profil alors je suis redirigé vers la page d'inscription.
+- Etant donné que j'ai un profil mais que je ne connais plus mon mot de passe au moment de me connecter lorsque je clique sur le lien "mot de passe oublié" alors un mail est envoyé à mon adresse mail permettant le reset de ce mot de passe.
     
 Tâches techniques
 ----------
-- formulaire de connexion avec deux champs texte (email et mot de passe) et un bouton (connexion) liè à un appel sur l'API
+- formulaire de connexion avec deux champs texte (email et mot de passe) et un bouton (connexion) liè à un appel sur l'API /v1/authentification/connexion, l'API est mise en place dans des Technical stories indépendantes.
 - lien de redirection vers la page de création de profil
+- lien vers "mot de passe oublié" lié à un appel API /v1/authentification/reset, l'API est mise en place dans des Technical stories indépendantes.
 - flèche en haut à gauche pour un retour en arrière dans la navigation
 
 `Crenier Amaury` 
