@@ -17,6 +17,7 @@
 - https://github.com/spencermountain/wtf_wikipedia
 - https://medium.com/react-native-training
 - https://react-native-async-storage.github.io/async-storage/docs/api
+- https://jestjs.io/docs/en/tutorial-react
 
 # API Externes:
 
