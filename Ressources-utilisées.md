@@ -35,3 +35,4 @@
 - https://python-sounddevice.readthedocs.io/en/0.3.12/api.html
 - https://python-sounddevice.readthedocs.io/en/0.3.12/api.html
 - https://docs.opencv.org/master/df/dfb/group__imgproc__object.html#gga3a7850640f1fe1f58fe91a2d7583695dac6677e2af5e0fae82cc5339bfaef5038
+- https://stackoverflow.com/questions/58158129/understanding-and-evaluating-template-matching-methods
