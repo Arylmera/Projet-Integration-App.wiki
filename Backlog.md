@@ -17,11 +17,18 @@ Elle possède un menu en bas de son écran lui permettant de naviguer vers les p
 - Paramètres
 
 par un simple clic sur leur icône respective.
-Chacun de ces lien possède un icone représentatif de cette page.
-La couleur de la bare inférieur est en inversée lorsque l'utilisateur ce trouve sur la dite page, afin d'avoir une représentation visuelle de sa position dans l'application.
+Chacun de ces lien possède un icone représentatif de cette page ainsi que le nom de la page vers lequel elle redirige.
+La couleur de la bar inférieur est en inversée lorsque l'utilisateur ce trouve sur la dite page, afin d'avoir une représentation visuelle de sa position dans l'application.
 
-De plus, en haut de son écran, son icône de profile est affichée 
+De plus, en haut à droite de son écran, son icône de profile est affichée dans la bar supérieur de l'application
 (ou une icône temporaire dans le cas contraire) lui permettant par un clique sur celle-ci d'arriver sur la page de son profil.
+
+La navigation ce fera grâce a "React-Navigationn V5" et sera implémenté pour toute l'application.
+
+Prérequis
+---------
+- mise en place des vues temporaires pour chaque bouton de bas de page
+- mise en place de la vue temporaire du profile
 
 Acceptation
 ----------
