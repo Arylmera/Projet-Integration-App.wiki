@@ -291,7 +291,7 @@ Acceptation
 Tâches techniques
 ----------
 - Champ texte de recherche liè à un appel sur l'API _**/v1/api/oiseaux**_, l'API est mise en place dans des technical stories indépendantes.
-Par exemple, si nous effectuons une requête sur l'API _**/v1/api/oiseaux?recherche=moineau**_, alors nous aurons le résultat suivant {"success":1,"data":[{"idoiseaux":3,"nom":"Moineau domestique","espece":"Passer domesticus","details":"plus d'information"}]}
+Par exemple, si nous effectuons une requête sur l'API _**/v1/api/oiseaux?recherche=moineau**_, alors nous aurons le résultat suivant `{"success":1,"data":[{"idoiseaux":3,"nom":"Moineau domestique","espece":"Passer domesticus","details":"plus d'information"}]}`
 - Liste affichant les résultats de la recherche
 
 `Janssens Florent` 
