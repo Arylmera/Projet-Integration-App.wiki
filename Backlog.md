@@ -33,9 +33,9 @@ Prérequis
 Acceptation
 ----------
 
-- Étant donnée que je lance mon application, j'arrive directement sur la page statistique.
+- Étant donnée que je lance mon application, j'arrive directement sur la page de connexion.
 - Étant donnée que j'ai cliqué sur une icône, je suis redirigé vers sa page.
-- Étant donnée que je clique sur mon profil, j'arrive sur la page de mon profil.
+- Étant donnée que je clique sur mon profil, j'arrive sur la page de mon profil si je suis connecté.
 - Quand je suis sur une page, la couleur de sont bouton s'inverse
 
 Tâches techniques
@@ -44,6 +44,12 @@ Tâches techniques
 - Mise en place de la navigation inter-page
 - Mise en place d'un menu en bas d'application
 - Mise en place d'une bannière en haut d'application
+
+Liens
+----------
+- Choix support
+- Choix Design
+- Plan application
 
 `Lemer Guillaume`
 
@@ -119,6 +125,10 @@ Tâches techniques
 - Liste ordonnée par date présentant l'historique
 - Flèche en haut à gauche pour un retour en arrière dans la navigation
 
+Liens
+----------
+- Profile mis en place
+
 `Florent Janssens` 
 
 </details>
@@ -131,19 +141,23 @@ Tâches techniques
 Description
 ----------
 
-Quand je clique sur mon icône de profil, je veux pouvoir accéder à la page de mon profil reprenant mon image de profil, mon nom d'utilisateur et mes informations personnelles que j'ai rentré lors de mon inscription.
+Quand je clique sur mon icône de profil, je veux pouvoir accéder à la page de mon profil reprenant mon image de profil, mon nom d'utilisateur et mes informations personnelles que j'ai rentré lors de mon inscription. Ainsi que la possibilité de me déconnecter ou de modifier mes informations personnelles.
 
 Acceptation
 ----------
 - Étant donné que je suis sur mon profil, je vois mon image de profil
 - Étant donné que je suis sur mon profil, je vois mon nom d'utilisateur
 - Étant donné que je suis sur mon profil, je vois mes informations
+- Étant donné que je suis sur mon profil, je vois un bouton pour me déconnecter
+- Étant donné que je suis sur mon profil, je vois un bouton pour changer mes informations
 
 Tâches techniques
 ----------
 - Mise en place de la page se profil
 - Mise en place d'une image de profile
 - Mise en place des champs textes
+- Mise en place de la page de déconnection
+- Mise en place de la page de modification des informations personnelles
 
 `Lemer Guillaume`
 
@@ -282,7 +296,7 @@ Tâches techniques
 
 Description
 ----------
-Via la page historique ou recherche, l'utilisateur peut être redirigé vers une page présentant les oiseaux plus en détails. Pour chaque espèce, la page affiche une description spécifique.
+Via la page historique ou recherche, l'utilisateur peut être redirigé vers une page présentant les oiseaux plus en détails. Pour chaque espèce, la page affiche une description spécifique chargée depuis l'internet ainsi que des caractéristiques de celui-ci si présentes.
 
 Acceptation
 ----------
@@ -310,12 +324,16 @@ En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation
 
 Acceptation
 ----------
-- Etant donné que j'ai cliqué sur tips alors j'ai accès aux différents conseils.
+- Etant donné que j'ai cliqué sur tips alors je suis redirigé vers la page correspondante.
+- Étant donné que je suis sur la page tips, une liste de tips m'est montée
+- Étant donné que je suis sur la page tips, ces tips sont séparés et distinctifs
 
 Tâches techniques
 ----------
+- Mise en place de la page de tips
+- Affichage de la liste des tips
 
-`auteur de la us` 
+`Lemer Guillaume` 
 
 </details>
 
@@ -332,6 +350,9 @@ Acceptation
 
 Tâches techniques
 ----------
+
+
+
 
 `auteur de la us` 
 
