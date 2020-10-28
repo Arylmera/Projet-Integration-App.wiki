@@ -159,6 +159,14 @@ Tâches techniques
 - Mise en place de la page de déconnection
 - Mise en place de la page de modification des informations personnelles
 
+Liens
+----------
+- Interface mise en place
+- Profile mis en place
+- DB mise en place
+- Gestion Profiles dans la DB
+- Gestion des Comptes dans la DB
+
 `Lemer Guillaume`
 
 </details>
