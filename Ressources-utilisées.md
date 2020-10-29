@@ -18,6 +18,7 @@
 - https://medium.com/react-native-training
 - https://react-native-async-storage.github.io/async-storage/docs/api
 - https://jestjs.io/docs/en/tutorial-react
+- https://github.com/oblador/react-native-vector-icons?fbclid=IwAR11PlRaWQvsEaX7RqJ3q9tmAYkbSJdDWt7LJDGN0vfq2JEDF1jOVn4S6-s#bundled-icon-sets
 
 # API Externes:
 
