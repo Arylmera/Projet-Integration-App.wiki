@@ -213,7 +213,7 @@ Acceptation
 - Etant donné que mon adresse email et mon mot de passe sont validés lorsque que je clique sur le bouton connexion alors je suis redirigé sur la page de profil.
 - Etant donné que mon adresse mail et/ou mon mot de passe ne sont pas validés lorsque je clique sur le bouton connexion alors la page est rafraichie et je suis invité à entrer à nouveau mes informations. Une alerte m'affiche ce qui a posé problème.
 - Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de création d'un nouveau profil alors je suis redirigé vers la page d'inscription.
-- Etant donné que j'ai un profil mais que je ne connais plus mon mot de passe au moment de me connecter lorsque je clique sur le lien "mot de passe oublié" alors un mail est envoyé à mon adresse mail permettant le reset de ce mot de passe.
+- Etant donné que j'ai un profil mais que je ne connais plus mon mot de passe au moment de me connecter lorsque je clique sur le lien "mot de passe oublié" alors je suis redirigé sur la page de reset du mot de passe.
     
 Tâches techniques
 ----------
