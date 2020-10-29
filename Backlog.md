@@ -204,20 +204,21 @@ Tâches techniques
 
 Description
 ----------
-En démarrant l'application, après un écran de chargement, l'utilisateure arrive sur une page de connexion s'il ne sait pas déjà connecté auparavant. La page possède deux champs texte permettant de renseigner l'email et le mot de passe. Ensuite, 3 boutons sont positionnés sous les champs texte. Premièrement, un bouton connexion paermettant de se connecter si les informations données sont exactes et qu'on compte utilisateur existe pour cette adresse mail. deuxièmement, un bouton inscription qui redirige sur la page d'inscription. Enfin, un bouton "mot de pass oublié" qui nous redirige vers une page de reste du mot de passe. 
-La page de connexion est aussi accessible si un utilisateur connecté se déconnecte via le bouton déconnexion de la page de profil ou si l'utilisateur se connecte à partir d'un autre appareil avec lequel il ne s'est pas encore connecté ou depuis trop llongtemps.
+En démarrant l'application, après un écran de chargement, l'utilisateur arrive sur une page de connexion s'il ne s'est pas déjà connecté auparavant. La page possède deux champs texte permettant de renseigner l'email et le mot de passe. Ensuite, 3 boutons sont positionnés sous les champs texte. Premièrement, un bouton connexion permettant de se connecter si les informations données sont exactes et qu'un compte utilisateur existe pour cette adresse mail. Deuxièmement, un bouton inscription qui redirige sur la page d'inscription. Enfin, un bouton "mot de pass oublié" qui nous redirige vers une page de reset du mot de passe. 
+La page de connexion est aussi accessible si un utilisateur connecté se déconnecte via le bouton déconnexion de la page de profil ou si l'utilisateur se connecte à partir d'un autre appareil avec lequel il ne s'est pas encore connecté ou depuis trop longtemps.
 
     
 Acceptation
 ----------
 - Etant donné que mon adresse email et mon mot de passe sont validés lorsque que je clique sur le bouton connexion alors je suis redirigé sur la page de profil.
-- Etant donné que mon adresse mail et/ou mon mot de passe ne sont pas validés lorsque je clique sur le bouton connexion alors la page est rafraichie et je suis invité à entrer à nouveau mes informations.
+- Etant donné que mon adresse mail et/ou mon mot de passe ne sont pas validés lorsque je clique sur le bouton connexion alors la page est rafraichie et je suis invité à entrer à nouveau mes informations. Une alerte m'affiche ce qui a posé problème.
 - Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de création d'un nouveau profil alors je suis redirigé vers la page d'inscription.
 - Etant donné que j'ai un profil mais que je ne connais plus mon mot de passe au moment de me connecter lorsque je clique sur le lien "mot de passe oublié" alors un mail est envoyé à mon adresse mail permettant le reset de ce mot de passe.
     
 Tâches techniques
 ----------
-- la connexion se fait avec un appel (onPress) à une méthode de connexion avec email et mot de passe provenant de la librairie firebase authentifcation (import firebase from 'firebase').
+- le nom du component est connexionProfilView
+- la connexion se fait avec un appel (onPress) à une méthode de connexion avec email et mot de passe provenant de la librairie de firebase authentifcation (import firebase from 'firebase').
 - lien de redirection vers la page de création de profil (redirection sur le component inscriptionProfilView)
 - lien vers "mot de passe oublié" redirigant sur la page de reset du mot de passe (redirection sur le component ResetPasswordProfilView)
 - le champ de mot de passe permet une saise discrète et les caractères sont remplacés par des points noir à l'exception du dernier pour que le mot de passe ne soit pas visible directement.
