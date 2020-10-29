@@ -204,10 +204,8 @@ Tâches techniques
 
 Description
 ----------
-En cliquant sur l'icone de profil en haut à droite de l'interface,
-l'utilisateur est redirigé sur une page de connexion qui l'invite à entrer son adresse email 
-et son mot de passe (les caractères sont cachés par des points noirs lorsque le mot de passe est inséré) et à cliquer sur le bouton connexion afin d'être connecté avec son profil à l'application.
-En dessous du bouton un lien est disponible pour la création d'un nouveau profil ainsi qu'un lien pour le reset du mot de passe d'un compte existant.
+En démarrant l'application, après un écran de chargement, l'utilisateure arrive sur une page de connexion s'il ne sait pas déjà connecté auparavant. La page possède deux champs texte permettant de renseigner l'email et le mot de passe. Ensuite, 3 boutons sont positionnés sous les champs texte. Premièrement, un bouton connexion paermettant de se connecter si les informations données sont exactes et qu'on compte utilisateur existe pour cette adresse mail. deuxièmement, un bouton inscription qui redirige sur la page d'inscription. Enfin, un bouton "mot de pass oublié" qui nous redirige vers une page de reste du mot de passe. 
+La page de connexion est aussi accessible si un utilisateur connecté se déconnecte via le bouton déconnexion de la page de profil ou si l'utilisateur se connecte à partir d'un autre appareil avec lequel il ne s'est pas encore connecté ou depuis trop llongtemps.
 
     
 Acceptation
@@ -219,10 +217,11 @@ Acceptation
     
 Tâches techniques
 ----------
-- formulaire de connexion avec deux champs texte (email et mot de passe) et un bouton (connexion) liè à un appel sur l'API _**/v1/authentification/connexion**_, l'API est mise en place dans des Technical stories indépendantes.
-- lien de redirection vers la page de création de profil
-- lien vers "mot de passe oublié" lié à un appel API _**/v1/authentification/reset**_, l'API est mise en place dans des Technical stories indépendantes.
-- flèche en haut à gauche pour un retour en arrière dans la navigation
+- la connexion se fait avec un appel (onPress) à une méthode de connexion avec email et mot de passe provenant de la librairie firebase authentifcation (import firebase from 'firebase').
+- lien de redirection vers la page de création de profil (redirection sur le component inscriptionProfilView)
+- lien vers "mot de passe oublié" redirigant sur la page de reset du mot de passe (redirection sur le component ResetPasswordProfilView)
+- le champ de mot de passe permet une saise discrète et les caractères sont remplacés par des points noir à l'exception du dernier pour que le mot de passe ne soit pas visible directement.
+- Les erreurs générées par firebase lors de l'action sur le bouton de connexion sont transmise à l'utilisateur via un popup de type Alert.
 
 `Crenier Amaury` 
 
