@@ -224,6 +224,8 @@ Tâches techniques
 - le champ de mot de passe permet une saise discrète et les caractères sont remplacés par des points noir à l'exception du dernier pour que le mot de passe ne soit pas visible directement.
 - Les erreurs générées par firebase lors de l'action sur le bouton de connexion sont transmise à l'utilisateur via un popup de type Alert.
 
+[lien vers la maquette dans Trello](https://trello.com/c/ynwgSKdK/14-us6-cr%C3%A9ation-profil-sprint-3-5-points)
+
 `Crenier Amaury` 
 
 </details>
