@@ -7,7 +7,7 @@
 Description
 ----------
 
-Lors du lancement de l'application, l'utilisateur arrive sur la page de ces statistiques.
+Lors du lancement de l'application, et que l'utilisateur est connecté l'utilisateur arrive sur la page de ces statistiques.
 Elle possède un menu en bas de son écran lui permettant de naviguer vers les pages : 
 
 - Statistiques
@@ -24,6 +24,9 @@ De plus, en haut à droite de son écran, son icône de profile est affichée da
 (ou une icône temporaire dans le cas contraire) lui permettant par un clique sur celle-ci d'arriver sur la page de son profil.
 
 La navigation ce fera grâce a "React-Navigationn V5" et sera implémenté pour toute l'application.
+Dans le cas ou l'utilisateur n'est pas connecté il est directement rediriger la page de login.
+
+(Le contenu des vues sont gérer dans les US qui leurs sont associées)
 
 Prérequis
 ---------
