@@ -473,6 +473,7 @@ Tâches techniques
 
 </details>
 
+----------
 #### `US19` En tant qu'utilisateur je veux avoir un site vitrine pour la promotion de mon produit
 <details>
 <summary> Detail </summary>
@@ -494,6 +495,7 @@ Tâches techniques
 
 </details>
 
+----------
 #### `US19.1` En tant qu'utilisateur je veux que le site vitrine soit développer en intégration continue
 <details>
 <summary> Detail </summary>
