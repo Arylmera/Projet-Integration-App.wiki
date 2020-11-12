@@ -7,7 +7,7 @@
 Description
 ----------
 
-Lors du lancement de l'application, et que l'utilisateur est connecté l'utilisateur arrive sur la page de ces statistiques.
+Lors du lancement de l'application, et que l'utilisateur est connecté l'utilisateur arrive sur la page de ses statistiques.
 Elle possède un menu en bas de son écran lui permettant de naviguer vers les pages : 
 
 - Statistiques
@@ -17,16 +17,11 @@ Elle possède un menu en bas de son écran lui permettant de naviguer vers les p
 - Paramètres
 
 par un simple clic sur leur icône respective.
-Chacun de ces lien possède un icone représentatif de cette page ainsi que le nom de la page vers lequel elle redirige.
-La couleur de la bar inférieur est en inversée lorsque l'utilisateur ce trouve sur la dite page, afin d'avoir une représentation visuelle de sa position dans l'application.
+Chacun de ces liens possèdent un icône représentatif de cette page ainsi que le nom de la page vers lequel il redirige.
+La couleur de la barre inférieure est en inversée lorsque l'utilisateur ce trouve sur la dite page, afin d'avoir une représentation visuelle de sa position dans l'application.
 
-De plus, en haut à droite de son écran, son icône de profile est affichée dans la bar supérieur de l'application
+De plus, en haut à droite de son écran, son icône de profil est affichée dans la bar supérieur de l'application
 (ou une icône temporaire dans le cas contraire) lui permettant par un clique sur celle-ci d'arriver sur la page de son profil.
-
-La navigation ce fera grâce a "React-Navigationn V5" et sera implémenté pour toute l'application.
-Dans le cas ou l'utilisateur n'est pas connecté il est directement rediriger la page de login.
-
-(Le contenu des vues sont gérer dans les US qui leurs sont associées)
 
 Prérequis
 ---------
@@ -38,8 +33,8 @@ Acceptation
 
 - Étant donnée que je lance mon application, j'arrive directement sur la page de connexion.
 - Étant donnée que j'ai cliqué sur une icône, je suis redirigé vers sa page.
-- Étant donnée que je clique sur mon profil, j'arrive sur la page de mon profil si je suis connecté.
-- Quand je suis sur une page, la couleur de sont bouton s'inverse
+- Étant donnée que je clique sur mon profil, j'arrive sur la page de mon profil.
+- Quand je suis sur une page, la couleur de son bouton s'inverse
 
 Tâches techniques
 ----------
@@ -47,6 +42,11 @@ Tâches techniques
 - Mise en place de la navigation inter-page
 - Mise en place d'un menu en bas d'application
 - Mise en place d'une bannière en haut d'application
+
+remarque: La navigation ce fera grâce a "React-Navigationn V5" et sera implémenté pour toute l'application.
+Dans le cas ou l'utilisateur n'est pas connecté il est directement rediriger la page de connexion.
+
+(Le contenu des vues sont gérer dans les US qui leurs sont associées)
 
 Liens
 ----------
