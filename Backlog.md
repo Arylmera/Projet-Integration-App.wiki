@@ -300,6 +300,8 @@ Tâches techniques
 Par exemple, si nous effectuons une requête sur l'API `http://146.59.195.248:3000/v1/api/oiseaux?recherche=moineau`, alors nous aurons le résultat suivant `{"success":1,"data":[{"idoiseaux":3,"nom":"Moineau domestique","espece":"Passer domesticus","details":"plus d'information"}]}`
 - Liste affichant les résultats de la recherche
 
+![Maquette ](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/Shearch.jpeg)
+
 `Janssens Florent` 
 
 </details>
