@@ -301,6 +301,7 @@ Par exemple, si nous effectuons une requête sur l'API `http://146.59.195.248:30
 - Liste affichant les résultats de la recherche
 
 ![Maquette ](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/Shearch.jpeg)
+![Maquette avec résultat](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/Search2.jpeg)
 
 `Janssens Florent` 
 
