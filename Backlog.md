@@ -207,16 +207,17 @@ Tâches techniques
 
 Description
 ----------
-En démarrant l'application, après un écran de chargement, l'utilisateur arrive sur une page de connexion s'il ne s'est pas déjà connecté auparavant. La page possède deux champs texte permettant de renseigner l'email et le mot de passe. Ensuite, 3 boutons sont positionnés sous les champs texte. Premièrement, un bouton connexion permettant de se connecter si les informations données sont exactes et qu'un compte utilisateur existe pour cette adresse mail. Deuxièmement, un bouton inscription qui redirige sur la page d'inscription. Enfin, un bouton "mot de pass oublié" qui nous redirige vers une page de reset du mot de passe. 
+En démarrant l'application, après un écran de chargement, l'utilisateur arrive sur une page de connexion s'il ne s'est pas déjà connecté auparavant. La page possède deux champs texte permettant de renseigner l'email et le mot de passe. Ensuite, 3 boutons sont positionnés sous les champs texte. Premièrement, un bouton connexion permettant de se connecter si les informations données sont exactes et qu'un compte utilisateur existe pour cette adresse mail. Deuxièmement, un bouton inscription qui redirige sur la page d'inscription. Enfin, un bouton "mot de pass oublié ?" qui nous redirige vers une page de reset du mot de passe. 
 La page de connexion est aussi accessible si un utilisateur connecté se déconnecte via le bouton déconnexion de la page de profil ou si l'utilisateur se connecte à partir d'un autre appareil avec lequel il ne s'est pas encore connecté ou depuis trop longtemps.
-
+Les bordures des champs texte sont claires et se foncent lorsque l'utilisateur sélectionne le champ en question.
+Lorsqu'une erreur intervient (par exemple un utilisateur non existant), alors les bordures des champs texte deviennent rouge et un message indiquant l'erreur est affiché en dessous.
     
 Acceptation
 ----------
-- Etant donné que mon adresse email et mon mot de passe sont validés lorsque que je clique sur le bouton connexion alors je suis redirigé sur la page de profil.
-- Etant donné que mon adresse mail et/ou mon mot de passe ne sont pas validés lorsque je clique sur le bouton connexion alors la page est rafraichie et je suis invité à entrer à nouveau mes informations. Une alerte m'affiche ce qui a posé problème.
-- Etant donné que je n'ai pas de profil lorsque je clique sur le bouton de création d'un nouveau profil alors je suis redirigé vers la page d'inscription.
-- Etant donné que j'ai un profil mais que je ne connais plus mon mot de passe au moment de me connecter lorsque je clique sur le lien "mot de passe oublié" alors je suis redirigé sur la page de reset du mot de passe.
+- Etant donné que mon adresse email et mon mot de passe sont validés lorsque que je clique sur le bouton connexion alors je suis redirigé sur la page de statistiques.
+- Etant donné que mon adresse mail et/ou mon mot de passe ne sont pas validés lorsque je clique sur le bouton connexion alors les bordures sont rouge et un message me signale l'erreur. Je peux alors corriger les informations fournies.
+- Etant donné que je clique sur le bouton de création d'un nouveau profil alors je suis redirigé vers la page d'inscription.
+- Etant donné que j'ai un profil mais que je ne connais plus mon mot de passe au moment de me connecter lorsque je clique sur le lien "mot de passe oublié ?" alors je suis redirigé sur la page de reset du mot de passe.
     
 Tâches techniques
 ----------
@@ -225,9 +226,11 @@ Tâches techniques
 - lien de redirection vers la page de création de profil (redirection sur le component inscriptionProfilView)
 - lien vers "mot de passe oublié" redirigant sur la page de reset du mot de passe (redirection sur le component ResetPasswordProfilView)
 - le champ de mot de passe permet une saise discrète et les caractères sont remplacés par des points noir à l'exception du dernier pour que le mot de passe ne soit pas visible directement.
-- Les erreurs générées par firebase lors de l'action sur le bouton de connexion sont transmise à l'utilisateur via un popup de type Alert.
+- Lors de la selection du champ email, le clavier se met en mode email (keyboardType="email-address")
+- Les erreurs générées par firebase lors de l'action sur le bouton de connexion sont transmise à l'utilisateur via un message de même couleur que les bordures d'erreur (#c20000).
+- de base les bordures des TextInput sont claires (#b8b8b8), une fois selectionnée par l'action onFocus elle se foncent (#000000) et redeviennent claires  avec l'action onBlur (#b8b8b8).
 
-[lien vers la maquette dans Trello](https://trello.com/c/ynwgSKdK/14-us6-cr%C3%A9ation-profil-sprint-3-5-points)
+[lien vers la maquette dans Trello](https://trello.com/c/qGg8aM5j/26-us7-connexion-applicationsprint-3-13-points)
 
 `Crenier Amaury` 
 
