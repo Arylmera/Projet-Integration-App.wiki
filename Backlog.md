@@ -481,16 +481,23 @@ Tâches techniques
 
 Description
 ----------
-Un site internet contenant toutes les informations sur le produit ainsi que le projet.
+Un site internet contenant toutes les informations sur le produit, l'application ainsi que le projet.
+Celui-ci est composé de 3 pages:
+- Une page informative 
+- Une page de présentation du projet
+- Une page de statistiques
 
+Prérequis
+----------
+- Mise en place du déploiement automatique du site.
 
 Acceptation
 ----------
-- 
+- Etant donné que je clique sur le lien d'une page, je suis redirigé sur celle-ci.
 
 Tâches techniques
 ----------
-- Mise en place du site internet.
+- Mise en place de chaque page.
 
 `Nilens Arnaud` 
 
