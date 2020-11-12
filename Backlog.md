@@ -50,9 +50,7 @@ Dans le cas ou l'utilisateur n'est pas connecté il est directement rediriger la
 
 Liens
 ----------
-- Choix support
-- Choix Design
-- Plan application
+[maquette dans Trello](https://trello.com/c/nYrDYgjk/7-us1-accueil-application-sprint-1-8-points)
 
 `Lemer Guillaume`
 
