@@ -338,20 +338,27 @@ Tâches techniques
 
 Description
 ----------
-En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page tips. Sur cette page, l’utilisateur a la possibilité de voir les différents conseils pour bien s’occuper des oiseaux en fonction des saisons.
+En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page tips. Sur cette page, l’utilisateur a la possibilité de voir les différents conseils pour bien s’occuper des oiseaux en fonction des saisons. Dans cette page il trouvera donc un tips donné par saisons que l'utilisateur pourra sélectionné à son goût grâce à 4 boutons situé sur le dessus de l'écran. A chaque saisons sera appliqué un thème avec des couleurs spécifiques à chaque fois. Ensuite l'utilisateur trouvera un bouton où il lui sera demander si il veut construire un abris pour oiseaux. Si il clique dessus il arrivera sur une page comprennent plein de photos de nichoirs avec chaque fois une légère description de ceux-ci. Lorsqu'il cliquera dessus l'utilisateur sera rediriger vers une page plus détailler de l'abri en question avec une photo de celui-ci, le plan et une description plus complète.
 
 Acceptation
 ----------
 - Etant donné que j'ai cliqué sur tips alors je suis redirigé vers la page correspondante.
-- Étant donné que je suis sur la page tips, une liste de tips m'est montée
-- Étant donné que je suis sur la page tips, ces tips sont séparés et distinctifs
+- Étant donné que je suis sur la page tips, une liste de saison m'est donné
+- Étant donné que je suis sur la page tips un bouton me permettant d'avoir plus d'info sur les abris pour oiseau m'est donné
+- Étant donné que je clique sur le bouton pour les abris je suis redirigé ers une page ayant une liste d'abris divers et varié
+- Étant donné que je clique sur un abri en particulier je suis rediriger vers une page plus spécifique, celle-ci comprend une photo, un plan et une 
+  description plus importante
+
 
 Tâches techniques
 ----------
 - Mise en place de la page de tips
-- Affichage de la liste des tips
+- Mise en place de la page avec touts les abris 
+- Affichage de la liste avec touts les abris 
+- Mise en place des pages détaillés de chaque abris
 
-`Lemer Guillaume` 
+
+`Antoine Grégoire` 
 
 </details>
 
