@@ -18,3 +18,4 @@ D’un point de vue du développement, nous sommes assez familier avec JavaScrip
 
 # Traitement des signaux : 
 `Python`: Le projet étant en intégration avec le cours de traitement des signaux nous devions nous diriger vers un language permettant la création d'algorithme tel que Matlab ou Python. Notre choix c'est porté sur python car certains avaient quelques bases et aussi car nous n'avon spas de license pour Matlab. Python semble mieux adapté pour une programmation sur Raspberry Pi.
+Python possède également de nombreuses librairies bien documentées pour le projet que nous souhaitons réalisé.
