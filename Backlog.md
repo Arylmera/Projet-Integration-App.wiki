@@ -363,7 +363,7 @@ Tâches techniques
 - Affichage de la liste avec touts les nichoirs 
 - Affichage de la liste avec touts les mangeoires 
 - Mise en place des pages détaillés de chaque nichoirs (mesures, astuces, matériels, plan)
-- Mise en place des pages détaillés de chaque mangeoires (mesures, astuces, matériels, plan)
+- Mise en place des pages détaillés de chaque mangeoires (matériels, plan)
 - Ajout d'un quizz sur les oiseaux
 
 
