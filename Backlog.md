@@ -338,27 +338,36 @@ Tâches techniques
 
 Description
 ----------
-En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page tips. Sur cette page, l’utilisateur a la possibilité de voir les différents conseils pour bien s’occuper des oiseaux en fonction des saisons. Dans cette page il trouvera donc un tips donné par saisons que l'utilisateur pourra sélectionné à son goût grâce à 4 boutons situé sur le dessus de l'écran. Ensuite l'utilisateur trouvera un bouton où il lui sera demander si il veut construire un abris pour oiseaux. Si il clique dessus il arrivera sur une page comprennent plein de photos de nichoirs avec chaque fois une légère description de ceux-ci. Lorsqu'il cliquera dessus l'utilisateur sera rediriger vers une page plus détailler de l'abri en question avec une photo de celui-ci, le plan et une description plus complète.
+En cliquant sur l'icone Tips en bas de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page tips. Sur cette page, l’utilisateur a la possibilité de voir les différents conseils pour bien s’occuper des oiseaux en fonction des saisons. Dans cette page il trouvera donc un tips donné par saisons que l'utilisateur pourra sélectionné à son goût grâce à 4 boutons situé sur le dessus de l'écran. A noter que quand l'utilisateur arrive sur la page tips, la saison actuelle est directement sélectionnée. Il trouvera également un bouton pour avoir plus d'information sur la saison spécifique. S'il clique dessus, alors il sera redirigé vers une page comprenant les détails sur l'alimentation pour la saison choisis et les différentes nourriture a donner aux oiseaux. Ensuite l'utilisateur trouvera en dessous de la description de la saison, 2 items avec un bouton a chaque fois où il lui sera proposé de construire un nichoir ou un mangeoire pour oiseaux. S'il clique dessus il arrivera sur une page comprennent une liste d'item illustrés et décris avec la possibilité d'accéder aux détails de la construction spécifique. Lorsqu'il cliquera pour accéder aux détails spécifiques, l'utilisateur sera rediriger vers une page plus détailler de l'item en question avec des mesures détaillés, des astuces, le matériel nécessaire à la construction et le plan détailé.
 
 Acceptation
 ----------
 - Etant donné que j'ai cliqué sur tips alors je suis redirigé vers la page correspondante.
-- Étant donné que je suis sur la page tips, une liste de saison m'est donné
-- Étant donné que je suis sur la page tips un bouton me permettant d'avoir plus d'info sur les abris pour oiseau m'est donné
-- Étant donné que je clique sur le bouton pour les abris je suis redirigé ers une page ayant une liste d'abris divers et varié
-- Étant donné que je clique sur un abri en particulier je suis rediriger vers une page plus spécifique, celle-ci comprend une photo, un plan et une 
-  description plus importante
+- Etant donné que je n'ai pas de connexion internet, je peux quand meme accéder aux différentes informations.
+- Étant donné que je suis sur la page tips, les tips de la saisons actuel m'est proposé.
+- Étant donné que je suis sur la page tips et que je désire avoir plus d'information correspondante à la saison, alors je suis redirigé vers une page avec plus d'information sur l'alimentation en fonction de la saison.
+- Étant donné que je suis sur la page tips et que je désire avoir plus d'information sur la construction et le choix de nichoirs, alors je suis redirigé vers la page correspondante aux différents plan de construction de nichoirs.
+- Étant donné que je suis sur la page tips et que je désire avoir plus d'information sur la construction et le choix de mangeoires, alors je suis redirigé vers la page correspondante aux différents plan de construction de mangeoires.
+- Étant donné que je clique sur un nichoir en particulier, je suis rediriger vers une page plus spécifique, celle-ci comprend les différentes mesures, astuces, matériels et plan de construction.
+- Étant donné que je clique sur un mangeoire en particulier, je suis rediriger vers une page plus spécifique, celle-ci comprend les différentes mesures, matériels et plan de construction.
+ 
 
 
 Tâches techniques
 ----------
 - Mise en place de la page de tips
-- Mise en place de la page avec touts les abris 
-- Affichage de la liste avec touts les abris 
-- Mise en place des pages détaillés de chaque abris
+- Mise en place automatique de la saison
+- Mise en place des pages détaillés de chaque saisons avec l'alimentation recommandé
+- Mise en place de la page avec touts les nichoirs 
+- Mise en place de la page avec touts les mangeoires 
+- Affichage de la liste avec touts les nichoirs 
+- Affichage de la liste avec touts les mangeoires 
+- Mise en place des pages détaillés de chaque nichoirs (mesures, astuces, matériels, plan)
+- Mise en place des pages détaillés de chaque mangeoires (mesures, astuces, matériels, plan)
+- Ajout d'un quizz sur les oiseaux
 
 
-`Antoine Grégoire` 
+`Florent Janssens et Antoine Grégoire` 
 
 </details>
 
