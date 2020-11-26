@@ -12,12 +12,14 @@
 ***
 6. [Analyse du produit](https://github.com/Arylmera/Projet-Integration-App/wiki/Analyse-du-produit)
 ***
-7. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
+7. [Approche Ethique](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-Ethique)
 ***
-8. [Schémas techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
+8. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
 ***
-9. [Ressources utilisées](https://github.com/Arylmera/Projet-Integration-App/wiki/Ressources-utilis%C3%A9es)
+9. [Schémas techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
 ***
-10. [Bilan du projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet)
+10. [Ressources utilisées](https://github.com/Arylmera/Projet-Integration-App/wiki/Ressources-utilis%C3%A9es)
+***
+11. [Bilan du projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet)
 
 
