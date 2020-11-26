@@ -544,6 +544,8 @@ Tâches techniques
 `Nilens Arnaud` 
 
 </details>
+
+----------
 #### `US20` En tant qu'utilisateur je peux m'entrainer à la reconnaissance des oiseaux par leur photo
 <details>
 <summary> Detail </summary>   
