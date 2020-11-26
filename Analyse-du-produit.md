@@ -13,4 +13,12 @@ peu) et adéquatement commentées dans le texte.
 
 # Publique Cible
 
+- Personnes qui on des oiseaux
+- Personnes qui aiment les oiseaux et la nature
+
 # Amélioration du produit
+
+- Rajouter la migration
+- Rajouter les oiseaux blessés
+- Rajouter les oiseaux baguées
+- Forum entre les personnes sur la page web
