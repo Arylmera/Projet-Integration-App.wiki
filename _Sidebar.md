@@ -1,5 +1,4 @@
-#Menu
-***
+# Menu
 [Home](https://github.com/Arylmera/Projet-Integration-App/wiki)
 ***
 1. [Description initiale](https://github.com/Arylmera/Projet-Integration-App/wiki/Description-initiale)
