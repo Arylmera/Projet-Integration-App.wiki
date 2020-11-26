@@ -544,6 +544,29 @@ Tâches techniques
 `Nilens Arnaud` 
 
 </details>
+#### `US20` En tant qu'utilisateur je peux m'entrainer à la reconnaissance des oiseaux par leur photo
+<details>
+<summary> Detail </summary>   
+
+Description
+----------
+
+Sur la page tips je trouve un bouton quiz. en cliquant us rcelui ci je me vois proposer plusieurs questions de reconnaissance visuel d'oiseau.
+
+Acceptation
+----------
+- Etant donné que je clique sur le lien d'une page, je suis redirigé sur celle-ci.
+- Etant donné que je clique sur une réponse je sais si elle est bonne ou non.
+
+Tâches techniques
+----------
+- centralisation des questions.
+- mise en page de chaque questions.
+- mise en place du système de vérification grâce à un code couleur.
+
+`Antoine Grégoire` 
+
+</details>
 
 ----------
 # Technical stories : 
