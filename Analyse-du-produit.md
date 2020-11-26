@@ -1,4 +1,4 @@
-# Consignes :
+# Consignes
 Une analyse du produit développé par rapport à cette description initiale, avec
 une réflexion sur les différences obtenues.
 
@@ -10,3 +10,7 @@ phase avec les demandes de ce dernier.
 Les fonctionnalités présentées doivent
 être illustrées par des captures d’écran soigneusement choisies (ni trop, ni trop
 peu) et adéquatement commentées dans le texte. 
+
+# Publique Cible
+
+# Amélioration du produit
