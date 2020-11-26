@@ -1,4 +1,5 @@
- [Home](https://github.com/Arylmera/Projet-Integration-App/wiki)
+***
+[Home](https://github.com/Arylmera/Projet-Integration-App/wiki)
 ***
 1. [Description initiale](https://github.com/Arylmera/Projet-Integration-App/wiki/Description-initiale)
 ***
@@ -21,5 +22,5 @@
 10. [Ressources utilisées](https://github.com/Arylmera/Projet-Integration-App/wiki/Ressources-utilis%C3%A9es)
 ***
 11. [Bilan du projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet)
-
+***
 
