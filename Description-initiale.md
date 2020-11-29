@@ -1,3 +1,4 @@
+# Description du projet
 
 Les Nations Unies ont en 2015 rédigé un rapport présentant les différents objectifs de développement durable qui constituent un plan d'action pour la paix, l'humanité, la planète et la prospérité. C'est dans ce cadre qu'un des grands objectifs est de préserver et restaurer les écosystèmes terrestres.<br>
 Parmi l'ensemble de la biodiversité, l'avifaune est particulièrement menacée. En effet, en Wallonie, la tendance globale va vers une diminution des populations d'oiseaux communs avec une perte moyenne de 31% des effectifs entre 1990 et 2017 (etat.environnement.wallonie.be, Evolution des populations d'oiseaux communs, 2018).
@@ -8,7 +9,9 @@ Concrètement, il s'agit d'un boitier que l'on dépose à l'endroit souhaité et
 
 Chaque petit geste compte, en plus d'aider au recensement en général, vous préserver les espèces qui vous entourent.
 
-**<u>Objectif :</u>** recenser les oiseaux en wallonie et aider à leur préservation<br>
+# Aspects du projet
+
+**<u>Objectif :</u>** recenser les oiseaux en Wallonie et aider à leur préservation<br>
 **<u>Public cible :</u>** particuliers wallons voulant en savoir plus sur les oiseaux<br>
 **<u>Valeur ajoutée :</u>** permettre une action directe de l'utilisateur adaptée aux besoins des populations réellement présentes dans son environnement proche<br>
 **<u>Technologies intégrées:</u>** Electronique (boitier avec microphone et microcontrôleur, Traitement des signaux et données (reconnaissance du chant d'oiseau dans le bruit et comparaison du signal avec une base de données), développement mobile et web (application mobile, web, API), Base de données.
