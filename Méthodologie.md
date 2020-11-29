@@ -8,9 +8,9 @@ de Scrum Master durant le projet.
 
 # Versioning
 
-## Utilisation du workflow "Gitflow"
+### Utilisation du workflow [GitFlow](https://www.atlassian.com/fr/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=Le%20workflow%20Gitflow%20global%20est,cr%C3%A9%C3%A9es%20%C3%A0%20partir%20de%20develop%20.)
 
-<u>Le workflow Gitflow global est le suivant : </u>
+Le workflow Gitflow global est le suivant : 
 
 - Une branche de développement (develop) est créée à partir de master.
 - Une branche de version (release) est créée à partir de develop.
