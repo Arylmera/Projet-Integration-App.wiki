@@ -1,7 +1,37 @@
 # Green IT
 
-- Moin de requêtes a la DB
-- Pas de connection au réseau possible
-- Pas de "grosses" données
-- Pas de support physique propriétaire (capteur)
-- Pas de données superflues dans la DB
+Le _**green IT**_, ou _**numérique responsable**_, est un ensemble de techniques visant à réduire l'empreinte sociale, économique et environnementale du numérique.
+
+Dans le cadre de notre application, fortement axée sur la protection des oiseaux, de la nature et de leur habitat, il nous semblait évident de mettre en place quelques démarches afin de préserver la nature.
+
+## Diminution du nombre de requête a la base de donnée
+
+Une diminution du nombre de requête lors de l'utilisation de notre application nous permet de diminuer le trafic vers notre base de données.
+
+Une diminution du trafic, nous permet donc de diminuer l'impacte énergétique de notre application aussi bien du côté du transport de l'information que du côté du traitement de l'information sur les serveurs de notre base de données.
+
+## Possibilité de ne pas utiliser du réseau mobile
+
+La possibilité d'utiliser notre application et capteur sans connexion mobile itinérante permet de limiter également la consommation énergétique et la pollution numérique.
+
+Effectivement, le réseau mobile étant beaucoup énergivore que le wifi, limiter simplement sont utilisation est bénéfique.
+
+[Green IT Internet mobile](https://www.greenit.fr/2016/03/15/internet-mobile-la-4g-est-elle-une-abomination-energetique/)
+
+## Absence de transfert de grandes quantités de données
+
+Diminuer le nombre de transfert à notre base de donnée est un premier pas vers une consommation plus responsable, mais diminuer également la taille des données est un point également important.
+
+nous avons par conséquentes décidé de ne pas envoyer de données "lourdes", tel que de l'audio, des vidéos ou des images. Les données de ce type, mis à par quelques exceptions où leurs tailles ont été réduites au maximum, sont stockées de manière locale dans notre application. Afin d'éviter de devoir recharger par internet ce type de donnée.
+
+## Pas de support physique propriétaire pour notre capteur
+
+Pour notre capteur, aucun support propriétaire est nécessaire.
+
+Nous avons évidemment un support de base, étant une Raspberry-pi comprenant les éléments nécessaires au bon fonctionnement de notre capteur. Mais n'importe quel mini-ordinateur ou ordinateur de récupération peut faire tourner notre application. Celle-ci a été développée et paramétrée afin de pouvoir s'adapter au support sur le quelle elle opère.
+
+## Pas de données superflues dans la base de donnée
+
+Au niveau de la base de données à proprement parler de notre application, nous avons limité au maximum les données stockées. 
+
+Diminuer le nombre de données stockées dans notre base de données s'inscrit également dans la diminution globale de l'empreinte énergétique de notre application, étant données que le fonctionnement et le traitement de l'information dans une base de données est énergivores.
