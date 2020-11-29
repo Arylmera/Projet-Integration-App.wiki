@@ -13,12 +13,48 @@ peu) et adéquatement commentées dans le texte.
 
 # Publique Cible
 
-- Personnes qui on des oiseaux
-- Personnes qui aiment les oiseaux et la nature
+Les personnes amoureuses de la nature ou voulant en connaitre plus sur les oiseaux de notre région.
 
 # Amélioration du produit
 
-- Rajouter la migration
-- Rajouter les oiseaux blessés
-- Rajouter les oiseaux baguées
-- Forum entre les personnes sur la page web
+Diverses pistes sont envisageables pour une amélioration de notre produit
+
+## Rajouter la migration
+
+Une carte pourrait être disponible à un endroit de l'application.
+Celle-ci recenserait les différents courants migratoires des oiseaux de la région de l'utilisateur.
+Différentes informations pourrait lui être fournit sur ces migrations :
+- L'oiseau concerné
+- Le mode de vie de cette oiseau durant ca migration
+- Les caractéristiques de ca migration
+- La période et la durée de ca migration
+
+Un tel service pourrait ce baser notamment sur des informations obtenu depuis des sites web existants tel que :
+[EuroBirdPortal](https://eurobirdportal.org/be1/fr/#home/HIRRUS/r52weeks/CUCCAN/r52weeks/) (référencé par natagora)
+
+## Rajouter les oiseaux blessés
+
+Une page d'aide en cas de découverte d'un oiseau blessé pourrait également être mise en place.
+Reprennent notamment les premiers soins pouvant être apporté a un oiseau blessé ou en détresse.
+Mais également l'hôpital ou un centre de revalidation pour animaux sauvage le plus proche de l'utilisateur, par exemple [BirdsBay](https://www.birdsbay.net/) près de Louvain-la-Neuve.
+
+Quelques références :
+- [j'ai trouvé un animal blessé (natagora)](https://www.natagora.be/faqs/jai-trouve-un-oiseau-bague-que-faire)
+- [Ligue Royale Belge pour la Protection des Oiseaux](https://protectiondesoiseaux.be/les-centres-de-revalidation/vous-trouvez-un-animal-sauvage-blesse-que-faire/)
+
+## Rajouter les oiseaux baguées
+
+Une mise en place de la gestion des oiseaux bagué pourrait également être développé.
+Un système officiel est déjà présent par [INSTITUT ROYAL DES SCIENCES NATURELLES DE BELGIQUE](https://odnature.naturalsciences.be/bebirds/fr/report-a-ring/), mais une implémentation de leurs système dans notre application pourrait être implémenté si leur système nous le permet.
+
+## Forum entre les personnes sur la page web
+
+Une forum de discussion pourrait être mis en place sur le site web associé a notre application.
+Celui-ci pourrait comporter différents parties tel que:
+- une page personnelle gérée par l'utilisateur afin de mettre en avant ces découvertes ou moment avec les oiseaux- Des forums d'entraide entre les utilisateurs.- Des pages officiels des différents organismes publics voulant pouvoir toucher les internautes concernés et fournir des informations aux personnes intéressées.
+
+## Amélioration de l'algorithme de détection des oiseaux
+
+Un algorithme de détection plus poussé est envisageable, et défendu dans le projet de traitement de signal.
+Le machine-learning permettrait une bien meilleure détection des oiseaux, mais n'est pas réalisable en prenant compte les limites temporels du projet.
+Une telle approche augmenterait sensiblement la précision et le taux de détection de notre capteur.
