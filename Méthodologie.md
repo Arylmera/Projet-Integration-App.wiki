@@ -1,4 +1,4 @@
-# Consignes :
+# Consignes
 
 Une analyse de la mise en pratique de Scrum et du travail d’équipe : Qu’est-ce
 qui vous a le plus aidé, qu’est ce qui a posé problème, comment a évolué la
@@ -6,9 +6,9 @@ capacité du groupe, comment les différents rôles ont été tenus, etc. Cette 
 sera typiquement sous la responsabilité du ou des étudiants qui ont tenu le rôle
 de Scrum Master durant le projet.
 
-# Versioning : 
+# Versioning
 
-### Utilisation du workflow "Gitflow"
+## Utilisation du workflow "Gitflow"
 
 <u>Le workflow Gitflow global est le suivant : </u>
 
@@ -22,5 +22,5 @@ de Scrum Master durant le projet.
 
 # Rôles : 
 
-<u>Product Owner</u> : Crenier Amaury<br>
-<u>Scrum Master</u> : Changement à chaque sprint
+- <u>Product Owner</u> : Crenier Amaury<br>
+- <u>Scrum Master</u> : Changement à chaque sprint
