@@ -379,6 +379,7 @@ Tâches techniques
 Description
 ----------
 En cliquant sur l'icone Statistiques en bas à gauche de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page Statistiques. Sur cette page, l’utilisateur a la possibilité d’accéder à un résumé des données collecté par l’ensemble des capteurs des utilisateur et de son propre capteur. Ces données devront lui être présentés sous forme de graphique. Le premier graphique sera les 4 oiseaux les plus capturés avec à chaque fois le nombre de fois qu’il à été enregistré. Le second sera une évolution du nombre d’oiseaux capturés par mois.
+
 Acceptation
 ----------
 * Etant donné que j'ai cliqué sur Statistiques alors je suis redirigé vers la page correspondante.
