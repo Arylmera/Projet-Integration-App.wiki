@@ -25,7 +25,15 @@ ____
 
 ____
 ### Janssens Florent
+Ce projet d’intégration est arrivé à une période compliqué de notre vie étudiante. En effet, le confinement m’a demander de revoir entièrement ma façon de travailler.
 
+Au début du projet, j’avais encore la chance de retrouver le groupe chaque jeudi en présentiel, mais le début du projet a été consacré a énormément de recherches vu que je connaissais rien aux technologies utilisées. En plus de toutes les formations que j’ai suivi, il a fallut faire pas mal de tache administrative. Nous avons donc passé nos quelques semaines en présentiel à réaliser ces différentes taches.
+
+Ensuite, lorsque nous nous sommes retrouvé 100% à distance, les quelques problèmes ont commencé. J’ai eu du mal à géré le travail pour tous les cours et projets et j’avais l’impression de ne plus beaucoup avancé dans le projet d’intégration. En plus de cela, je pense également m’être trop focalisé sur une carte US (Test) que je n’arrivais pas à réaliser.  A cause d’un problème de communication au sein de notre groupe, je n’ai pas osé en parler.
+
+Enfin, lors de notre dernier sprint review, nous avons eu une longue discussion avec le professeur car j’avais l’impression de ne plus être intégrer au projet. Cette discussion fut très constructive vu qu’après ça, j’ai retrouvé une grande motivation à m’exprimer dans le projet par des US que j’ai pu redéfinir. J’ai pu également remettre en question mon fonctionnement au sein de notre groupe pour trouver des pistes d’améliorations.
+
+En conclusion, le projet d’intégration fut fatiguant à coté des autres cours mais je suis ravi du résultat de notre application. Nous sommes arrivé au bout et nous avons énormément appris que ce soit sur notre méthode de travail des nouvelles technologies utilisées.
 ____
 ### Cornil Jean
 
