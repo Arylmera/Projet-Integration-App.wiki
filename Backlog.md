@@ -378,13 +378,21 @@ Tâches techniques
 
 Description
 ----------
-
+En cliquant sur l'icone Statistiques en bas à gauche de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page Statistiques. Sur cette page, l’utilisateur a la possibilité d’accéder à un résumé des données collecté par l’ensemble des capteurs des utilisateur et de son propre capteur. Ces données devront lui être présentés sous forme de graphique. Le premier graphique sera les 4 oiseaux les plus capturés avec à chaque fois le nombre de fois qu’il à été enregistré. Le second sera une évolution du nombre d’oiseaux capturés par mois.
 Acceptation
 ----------
+* Etant donné que j'ai cliqué sur Statistiques alors je suis redirigé vers la page correspondante.
+* Etant donné que j'ai des oiseaux capturés par capteurs,  alors un top4 m’est présenté 
+* Etant donné que j'ai des oiseaux capturés par capteurs,  alors une évolution du nombre d’oiseaux par mois m’est présenté.
+* Etant donné que je n’ai aucun oiseaux capturés par capteurs,  alors les graphique ne m’affichent aucun données.
 
 Tâches techniques
 ----------
-
+* Mise en place de la page Statistiques 
+* Affichage d’un graphique en camembert du top4 pour tous les capteurs 
+* Affichage d’un graphique à 2 axes du nbrs d’oiseaux par mois pour tous les capteurs.
+* Affichage d’un graphique en camembert du top4 pour le capteur de l’utilisateur
+* Affichage d’un graphique à 2 axes du nbrs d’oiseaux par mois pour le capteur de l’utilisateur
 
 
 
