@@ -390,8 +390,10 @@ Acceptation
 Tâches techniques
 ----------
 * Mise en place de la page Statistiques 
+* Récupération de l'historique de tous les capteurs
 * Affichage d’un graphique en camembert du top4 pour tous les capteurs 
 * Affichage d’un graphique à 2 axes du nbrs d’oiseaux par mois pour tous les capteurs.
+* Récupération de l'historique du capteur de l'utilisateur
 * Affichage d’un graphique en camembert du top4 pour le capteur de l’utilisateur
 * Affichage d’un graphique à 2 axes du nbrs d’oiseaux par mois pour le capteur de l’utilisateur
 
