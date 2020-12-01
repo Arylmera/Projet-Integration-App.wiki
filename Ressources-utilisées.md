@@ -20,6 +20,11 @@
 - https://jestjs.io/docs/en/tutorial-react
 - https://github.com/oblador/react-native-vector-icons?fbclid=IwAR11PlRaWQvsEaX7RqJ3q9tmAYkbSJdDWt7LJDGN0vfq2JEDF1jOVn4S6-s#bundled-icon-sets
 - https://github.com/Polidea/react-native-ble-plx
+- https://reactnativeelements.com/docs/button_group
+- https://mangeoires.nichoirs.net/page3-2.html
+- https://nichoirs.net/page4.html
+- https://aboutreact.com/react-native-chart-kit/
+- https://www.thelearninguy.com/react-native-require-image-using-dynamic-names
 
 # API Externes:
 
