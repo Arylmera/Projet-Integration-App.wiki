@@ -378,13 +378,16 @@ Tâches techniques
 
 Description
 ----------
-En cliquant sur l'icone Statistiques en bas à gauche de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page Statistiques. Sur cette page, l’utilisateur a la possibilité d’accéder à un résumé des données collecté par son propre capteur. Ces données devront lui être présentés sous forme de résumé textuel. Il devra pouvoir accéder aux nombres d'oiseaux capturés, l'oiseau le plus capturé autour de chez lui, le premier et le dernier oiseau détecté.
+En cliquant sur l'icone Statistiques en bas à gauche de l’application dans la bar de navigation, l’utilisateur est redirigé sur une page Statistiques. Sur cette page, l’utilisateur a la possibilité d’accéder à un résumé des données collecté par son propre capteur. Ces données devront lui être présentés sous forme de résumé textuel et de graphique. Le résumé textuel devra lui présenté le nombres d'oiseaux capturés, l'oiseau le plus capturé autour de chez lui, le premier et le dernier oiseau détecté. Le premier graphique sera un pourcentage des oiseaux les plus capturés. Le second sera une évolution du nombre d’oiseaux capturés par mois.
+
 
 Acceptation
 ----------
 * Etant donné que j'ai cliqué sur Statistiques alors je suis redirigé vers la page correspondante.
 * Etant donné que j'ai des oiseaux capturés dans mon capteur, alors un résumé m'est présenté
 * Etant donné que je n’ai aucun oiseaux capturés dans mon capteur,  alors aucune info m'est affiché.
+* Etant donné que j'ai des oiseaux capturés dans mon capteur,  alors un pourcentage des oiseaux les plus capturés m’est présenté 
+* Etant donné que j'ai des oiseaux capturés dans mon capteur,  alors une évolution du nombre d’oiseaux par mois m’est présenté.
 
 Tâches techniques
 ----------
@@ -392,6 +395,7 @@ Tâches techniques
 * Récupération de l'historique de mon capteurs
 * Traitement des données 
 * Affichage du résumé sous forme de texte
+* Affichage des données récupérer dans des graphique
 
 
 
