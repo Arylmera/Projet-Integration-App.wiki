@@ -1,6 +1,6 @@
-# ODD
-`ODD 15` : Préserver et restaurer les écosystèmes terrestres, en veillant à les exploiter de façon durable, gérer durablement les forêts, lutter contre la désertification, enrayer et inverser le processus de dégradation des sols et mettre fin à l’appauvrissement de la biodiversité
-`ODD 12`  : Établir des modes de consommation et de production durables
+# Objectifs de développement durable
+* `ODD 15` : Préserver et restaurer les écosystèmes terrestres, en veillant à les exploiter de façon durable, gérer durablement les forêts, lutter contre la désertification, enrayer et inverser le processus de dégradation des sols et mettre fin à l’appauvrissement de la biodiversité
+* `ODD 12`  : Établir des modes de consommation et de production durables
 
 # Green IT
 
