@@ -23,6 +23,7 @@ Ici, nous laissons aux utilisateurs le choix en fonction d'un besoin ou non d'ac
 
 
 
+
 # Green IT
 
 Le _**green IT**_, ou _**numérique responsable**_, est un ensemble de techniques visant à réduire l'empreinte sociale, économique et environnementale du numérique.
