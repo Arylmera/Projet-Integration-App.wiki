@@ -1,7 +1,7 @@
 Afin d'arriver au projet le plus abouti possible nous avons décidé de se baser sur des choix technologiques pour lesquels nous avions déjà les bases nécessaires pour pouvoir aller plus loin de la complexité des fonctionnalités de notre projet.
 
 # Application : 
-`React Native` : 
+`React Native` : [React Native](https://fr.reactjs.org/)
 
 React permet de faire des applications cross-platofrms, flexibles, monopages.
 Cela nous apportes in réel intérêt dans notre applications vus que souhaitons que celle-ci puisse est installée sur les appareils de nos utilisateur quelles que soit leur système d’exploitation mobile.
