@@ -7,5 +7,5 @@
 * Cornil Jean
 * Antoine Grégoire
 
-App Android: 
-[Menura: Bird Tracker](https://github.com/Arylmera/Projet-Integration-App/blob/develop/pka/app-release.apk)
+Download Android App: 
+[Menura: Bird Tracker](https://github.com/Arylmera/Projet-Integration-App/raw/develop/pka/app-release.apk)
