@@ -9,8 +9,8 @@ Ici, nous laissons aux utilisateurs le choix en fonction d'un besoin ou non d'ac
 
 # Impacts + et - sur l'environnement, sur l'être humain et sur la société
 
-* Environnement :  
-** moins de déchets (réutilisation des capteurs)
+## Environnement :  
+* moins de déchets (réutilisation des capteurs)
 
 
 
