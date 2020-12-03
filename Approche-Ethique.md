@@ -1,3 +1,7 @@
+# ODD
+`ODD 15` : Préserver et restaurer les écosystèmes terrestres, en veillant à les exploiter de façon durable, gérer durablement les forêts, lutter contre la désertification, enrayer et inverser le processus de dégradation des sols et mettre fin à l’appauvrissement de la biodiversité
+`ODD 12`  : Établir des modes de consommation et de production durables
+
 # Green IT
 
 Le _**green IT**_, ou _**numérique responsable**_, est un ensemble de techniques visant à réduire l'empreinte sociale, économique et environnementale du numérique.
