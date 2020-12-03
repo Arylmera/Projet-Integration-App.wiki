@@ -1,6 +1,10 @@
 # Objectifs de développement durable
+
 * `ODD 15` : Préserver et restaurer les écosystèmes terrestres, en veillant à les exploiter de façon durable, gérer durablement les forêts, lutter contre la désertification, enrayer et inverser le processus de dégradation des sols et mettre fin à l’appauvrissement de la biodiversité
 * `ODD 12`  : Établir des modes de consommation et de production durables
+
+# Economie circulaire
+Ici, nous laissons aux utilisateurs le choix en fonction d'un besoin ou non d'acheter un capteur. A savoir que si le capteur serait produit en masse pour pouvoir le proposer à la commercialisation, nous choisirions de le produire en Belgique dans une entreprise locale. Si par contre l'utilisateur choisirai de ne pas investir dans un capteur car celui-ci pourrait déjà avoir un appareil électronique capable de faire tourner l'application, alors l'utilisateur aurait la possibilité de réutiliser ses appareils électronique (ex: ancien ordinateur portable). Au niveau du recyclage, si notre capteur deviendrait défaillant (micro) ou user, nous pourrions lui redonner une seconde vie dans un domaine d'application ne demandant pas l'utilisation du composant défaillant.
 
 # Green IT
 
