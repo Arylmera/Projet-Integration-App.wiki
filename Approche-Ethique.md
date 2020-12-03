@@ -4,6 +4,12 @@ Le _**green IT**_, ou _**numérique responsable**_, est un ensemble de technique
 
 Dans le cadre de notre application, fortement axée sur la protection des oiseaux, de la nature et de leur habitat, il nous semblait évident de mettre en place quelques démarches afin de préserver la nature.
 
+## Engagement énergétique de notre serveur (OVH)
+
+OVH a entamé il y a plus de 10 ans un processus de réduction de sa consommation d’énergie. Cela a commencé en 2003, avec la mise en place du système de watercooling sur les serveurs de l’ensemble des centres de données du groupe, ce qui permet de disperser 70 % de la chaleur émise par le processeur des serveurs.
+
+En 2007, la société a développé le concept d’ÉcoSalles : les climatiseurs y sont remplacés par un système de ventilation naturelle assurant, grâce à des allées chaudes et froides, la régulation des températures. L’association des ÉcoSalles et du watercooling permet aujourd’hui aux datacentres d’OVH d’atteindre un PUE (Power Usage Effectivess, un indicateur de référence mal standardisé, ndlr) compris entre 1 et 1,2.
+
 ## Diminution du nombre de requête a la base de donnée
 
 Une diminution du nombre de requête lors de l'utilisation de notre application nous permet de diminuer le trafic vers notre base de données.
