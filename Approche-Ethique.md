@@ -19,6 +19,9 @@ Ici, nous laissons aux utilisateurs le choix en fonction d'un besoin ou non d'ac
 ## Site vitrine : 
 * revente de capteur 
 
+# Economie de la fonctionnalité
+## passer d'un produit à un service : 
+* Notre produits (capteur) s’achète et permet de rendre service à l'utilisateur en recensant lui mêmes les oiseaux
 
 
 
