@@ -16,7 +16,7 @@
 
 7. [Approche Ethique](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-Ethique)
 
-7. [Tests mis en place]()
+7. [Tests mis en place](https://github.com/Arylmera/Projet-Integration-App/wiki/Tests-et-choix-des-tests)
 
 8. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
 
