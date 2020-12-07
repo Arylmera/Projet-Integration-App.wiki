@@ -76,3 +76,5 @@ Nous avons évidemment un support de base, étant une Raspberry-pi comprenant le
 Au niveau de la base de données à proprement parler de notre application, nous avons limité au maximum les données stockées. 
 
 Diminuer le nombre de données stockées dans notre base de données s'inscrit également dans la diminution globale de l'empreinte énergétique de notre application, étant données que le fonctionnement et le traitement de l'information dans une base de données est énergivores.
+
+# Accessibilité du site
