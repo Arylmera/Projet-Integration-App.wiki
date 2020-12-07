@@ -31,6 +31,9 @@ Notre choix c'est porté sur python car certains avaient quelques bases et aussi
 
 Python possède également de nombreuses librairies bien documentées pour le projet que nous souhaitons réalisé.
 
+# Test react native : 
+Pour la réalisation de nos test, nous avons fait le choix d'utiliser `Jest` . C'est l'une des bibliothèques de tests les plus populaires. Comme React, il est maintenu par Facebook et a été conçu pour fournir une configuration «zéro config» pour des performances maximales.
+
 # Site vitrine et forum : 
 `Angular`: [Angular](https://angular.io/)
 
