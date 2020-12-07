@@ -8,6 +8,8 @@
 
 3. [Choix techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Choix-techniques)
 
+3. [Serveur](https://github.com/Arylmera/Projet-Integration-App/wiki/Serveur-Mis-en-place) 
+
 4. [Aspects sécurité](https://github.com/Arylmera/Projet-Integration-App/wiki/Aspects-s%C3%A9curit%C3%A9)
 
 5. [Méthodologie](https://github.com/Arylmera/Projet-Integration-App/wiki/M%C3%A9thodologie)
