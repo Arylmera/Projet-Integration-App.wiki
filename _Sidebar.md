@@ -16,6 +16,8 @@
 
 7. [Approche Ethique](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-Ethique)
 
+7. [Approche Légale et GDPR](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-l%C3%A9gale-et-GDPR)
+
 7. [Tests mis en place](https://github.com/Arylmera/Projet-Integration-App/wiki/Tests-et-choix-des-tests)
 
 8. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
