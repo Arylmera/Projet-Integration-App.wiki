@@ -17,7 +17,7 @@ peu) et adéquatement commentées dans le texte.
 Toute personne travaillant pour une organisation d'étude du recensement des différents oiseaux par région.
 * `Particulier` : 
 Toutes personnes amoureuses de la nature ou voulant en connaitre plus sur les oiseaux de notre région.
-Nous pouvons prendre pour exemple notre ancien prof de mathématiques et électricité, monsieur DE VLEESCHOUWER, amoureux de photographie. Tout excité d'en découvrir plus sur les oiseaux se trouvant dans son jardin, celui-ci aurait acheter notre capteur. Grace à lui, il va pouvoir voir sur son application menura, les oisaux présents dans son jardin et de réaliser la plus belle photo de l'année.
+Nous pouvons prendre pour exemple notre ancien prof de mathématiques et électricité, monsieur DE VLEESCHOUWER, amoureux de photographie. Tout excité d'en découvrir plus sur les oiseaux se trouvant dans son jardin, celui-ci aurait acheter notre capteur. Grace à lui, il va pouvoir voir sur son application menura, les oiseaux présents dans son jardin et de réaliser la plus belle photo de l'année.
 
 
 
