@@ -20,8 +20,6 @@
 
 7. [Tests mis en place](https://github.com/Arylmera/Projet-Integration-App/wiki/Tests-et-choix-des-tests)
 
-8. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
-
 9. [Schémas techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
 
 10. [Bonnes pratiques et linter](https://github.com/Arylmera/Projet-Integration-App/wiki/Bonnes-pratiques-et-linter)
@@ -30,4 +28,5 @@
 
 13. [Bilan du projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet)
 
+8. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
 
