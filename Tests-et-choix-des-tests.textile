@@ -11,6 +11,6 @@ Enfin nous avons aussi tester l'inégalité dans nos tests. Afin d'être sur que
 !https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/test3.PNG(Test 3)!
 
 Enfin sur les 22 tests réalisés. Nous arrivons à en faire passer 19. Pour ce qui est des 3 tests qui n'arrivent pas à passer nous avons énormément chercher le problème mais nous n'avons malheureusement pas trouvé.
-!https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/test4.PNG(Total tests)!
+!https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/test5.PNG(Total tests)!
 
 
