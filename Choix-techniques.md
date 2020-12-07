@@ -30,3 +30,7 @@ Le projet étant en intégration avec le cours de traitement des signaux nous de
 Notre choix c'est porté sur python car certains avaient quelques bases et aussi car nous n'avon spas de license pour Matlab. Python semble mieux adapté pour une programmation sur Raspberry Pi.
 
 Python possède également de nombreuses librairies bien documentées pour le projet que nous souhaitons réalisé.
+
+#Site vitrine et forum : 
+`Angular`: [Angular](https://angular.io/)
+
