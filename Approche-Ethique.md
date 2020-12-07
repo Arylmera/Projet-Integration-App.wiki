@@ -11,6 +11,7 @@ Ici, nous laissons aux utilisateurs le choix en fonction d'un besoin ou non d'ac
 
 ## Environnement :  
 * moins de déchets (réutilisation des capteurs)
+* pas besoin d'un appareil propriétaire
 ## Humain / société : 
 * favoriser l'étude des oiseaux
 * éducatif (conseil comment s'occuper des oiseaux)
