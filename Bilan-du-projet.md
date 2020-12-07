@@ -5,6 +5,10 @@ rencontrées, sur les apprentissages et sur les perspectives apportées par ce
 
 # Aspects importants du projet
 
+## Difficultés
+
+## Aspects conséquents
+
 # Améliorations possibles
 
 # Bilan globale
