@@ -3,9 +3,11 @@
 Un bilan des points forts et améliorations à apporter au projet, des difficultés
 rencontrées, sur les apprentissages et sur les perspectives apportées par ce
 
-## Bilan globale
+# Améliorations possibles
 
-## Bilan personnel
+# Bilan globale
+
+# Bilan personnel
 
 ### Crenier Amaury
 
