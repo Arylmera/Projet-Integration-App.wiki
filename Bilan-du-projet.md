@@ -11,7 +11,7 @@ rencontrées, sur les apprentissages et sur les perspectives apportées par ce
 
 # Améliorations possibles
 
-# Bilan globale
+# Bilan global
 
 # Bilan personnel
 
@@ -30,7 +30,13 @@ Un tel projet fu épuisent a côté des autres cours et projets que nous avions 
 
 ____
 ### Nilens Arnaud
+J'ai trouvé ce projet assez lourd. De plus il prenait énormément de temps, difficile à trouver au milieu de la charge de travail demandée dans tout les cours ce quadri-ci. 
 
+Au bout de quelques semaines, j'ai totalement décroché du travail. Lors des 2 derniers sprints, j'ai pu retrouver ma place et une bonne ambiance de travail s'est réinstaurée au sein du groupe. Réaliser un projet en distanciel me semble vraiment compliqué.
+
+Je suis également déçu de na pas avoir pu réaliser la partie électronique de notre outil de traitement de signal. Même si cela est normal vu les circonstances actuelles.
+
+En conclusion, je pense avoir appris beaucoup de choses durant ce projet. Autant au niveau développement qu'au niveau organisationnel. Nous avons réussi à fournir un produit fini et nous pouvons, je pense, en être fiers.
 ____
 ### Janssens Florent
 Ce projet d’intégration est arrivé à une période compliqué de notre vie étudiante. En effet, le confinement m’a demander de revoir entièrement ma façon de travailler.
