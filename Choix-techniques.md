@@ -31,6 +31,6 @@ Notre choix c'est porté sur python car certains avaient quelques bases et aussi
 
 Python possède également de nombreuses librairies bien documentées pour le projet que nous souhaitons réalisé.
 
-#Site vitrine et forum : 
+# Site vitrine et forum : 
 `Angular`: [Angular](https://angular.io/)
 
