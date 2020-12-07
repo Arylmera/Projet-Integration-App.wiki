@@ -24,9 +24,9 @@ Ici, nous laissons aux utilisateurs le choix en fonction d'un besoin ou non d'ac
 * Notre produits (capteur) s’achète et permet de rendre service à l'utilisateur en recensant lui mêmes les oiseaux
 
 ## Les cibles : 
-* Professionnel : 
+* `Professionnel` : 
 Toute personne travaillant pour une organisation d'étude du recensement des différents oiseaux par région.
-* Particulier : 
+* `Particulier` : 
 Toutes personnes amoureuses de la nature ou voulant en connaitre plus sur les oiseaux de notre région.
 Nous pouvons prendre pour exemple notre ancien prof de mathématiques et électricité, monsieur DE VLEESCHOUWER, amoureux de photographie. Tout excité d'en découvrir plus sur les oiseaux se trouvant dans son jardin, celui-ci aurait acheter notre capteur. Grace à lui, il va pouvoir voir sur son application menura, les oisaux présents dans son jardin et de réaliser la plus belle photo de l'année.
 
