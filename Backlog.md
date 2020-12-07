@@ -545,7 +545,8 @@ Un site internet déployé et testé à chaque mise à jour de celui-ci.
 
 Acceptation
 ----------
-- 
+- Site web accessible
+- Déploiement automatique
 
 Tâches techniques
 ----------
