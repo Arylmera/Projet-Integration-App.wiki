@@ -2,7 +2,7 @@ Liens vers les points pour évaluation :
 
 1.2 [La liste des points d'améliorations particulièrement pertinents, ainsi que des bugs restants à corriger](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet#am%C3%A9liorations-possibles)
 
-1.5 [La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet#aspects-importants-du-projet)
+1.5 [La liste des aspects de votre projet particulièrement intéressants, difficiles, conséquents, ou dont vous êtes particulièrement fiers](https://github.com/Arylmera/Projet-Integration-App/wiki/Bilan-du-projet)
 
 2.1 [Description du projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Description-initiale)
 
