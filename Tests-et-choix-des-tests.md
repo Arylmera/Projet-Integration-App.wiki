@@ -17,7 +17,4 @@ Enfin, vous trouverez ci-dessous un résumé des tests lancés grâce à la comm
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/testconclu.PNG)
 
-# Test accessibilité 
-
-[Lignes directrices de l'accessibilitée](https://developer.mozilla.org/fr/docs/Accessibilit%C3%A9/Checklist_accessibilite_mobile)
 
