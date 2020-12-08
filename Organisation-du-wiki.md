@@ -40,4 +40,4 @@ Liens vers les points pour évaluation :
 
 8.1 (optionnel) modèle financier de votre projet ⚠️Nous n'avons pas mis en place de modèle financier⚠️
 
-9.1  [Outil et compte-rendu pour tester l'accessibilité de l'application](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-Ethique#accessibilit%C3%A9-du-site)
+9.1  [Outil et compte-rendu pour tester l'accessibilité de l'application](https://github.com/Arylmera/Projet-Integration-App/wiki/Tests-et-choix-des-tests#test-accessibilit%C3%A9)
