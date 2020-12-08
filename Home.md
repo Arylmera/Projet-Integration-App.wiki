@@ -7,6 +7,8 @@
 * Cornil Jean
 * Antoine Grégoire
 
-Download Android App: /b
-[Téléchargement PKA](https://github.com/Arylmera/Projet-Integration-App/raw/develop/pka/app-release.apk) /b
+Download Android App:
+
+[Téléchargement PKA](https://github.com/Arylmera/Projet-Integration-App/raw/develop/pka/app-release.apk)
+
 [Google Store](https://play.google.com/store/apps/details?id=com.menuratest)
