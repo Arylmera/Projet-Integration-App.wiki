@@ -12,7 +12,7 @@ Liens vers les points pour évaluation :
 
 2.6 [La listes des technologies utilisées et intégrées dans votre projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Choix-techniques)
 
-2.7 [documentation](https://github.com/Arylmera/Projet-Integration-App/wiki/Ressources-utilis%C3%A9es) et [schémas](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
+2.7 [documentation](https://github.com/Arylmera/Projet-Integration-App/wiki/Documentation) et [schémas](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
 
 3 [lien vers les rétrospectives réalisées](https://github.com/Arylmera/Projet-Integration-App/tree/develop/SprintsReview)
 
