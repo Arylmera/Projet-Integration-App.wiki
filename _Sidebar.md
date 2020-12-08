@@ -1,6 +1,6 @@
 # Menu
-0. [Home](https://github.com/Arylmera/Projet-Integration-App/wiki)
-0. [Lien évaluation](https://github.com/Arylmera/Projet-Integration-App/wiki/Organisation-du-wiki)
+- [Home](https://github.com/Arylmera/Projet-Integration-App/wiki)
+- [Lien évaluation](https://github.com/Arylmera/Projet-Integration-App/wiki/Organisation-du-wiki)
 ***
 1. [Description initiale](https://github.com/Arylmera/Projet-Integration-App/wiki/Description-initiale)
 
