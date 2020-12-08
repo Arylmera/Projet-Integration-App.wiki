@@ -21,7 +21,8 @@ Pour ce projet d'intégration, nous avons décider d'intégrer le projet de trai
 Certes des améliorations reste a apportées sur ce point (élaborées dans le rapport du projet de traitement de signal). Mais nous sommes capables de détecter un oiseaux par son chant.
 
 # Améliorations possibles
-
+<details>
+<summary> Detail </summary>
 Diverses pistes sont envisageables pour une amélioration de notre produit
 
 ## Rajouter la migration
@@ -63,6 +64,7 @@ Celui-ci pourrait comporter différents parties tel que:
 Un algorithme de détection plus poussé est envisageable, et défendu dans le projet de traitement de signal.
 Le machine-learning permettrait une bien meilleure détection des oiseaux, mais n'est pas réalisable en prenant compte les limites temporels du projet.
 Une telle approche augmenterait sensiblement la précision et le taux de détection de notre capteur.
+</details>
 
 # Bilan global
 
