@@ -24,6 +24,8 @@
 
 9. [Schémas techniques](https://github.com/Arylmera/Projet-Integration-App/wiki/Sch%C3%A9mas-techniques)
 
+9. [Documentation](https://github.com/Arylmera/Projet-Integration-App/wiki/Documentation)
+
 10. [Bonnes pratiques et linter](https://github.com/Arylmera/Projet-Integration-App/wiki/Bonnes-pratiques-et-linter)
 
 12. [Ressources utilisées](https://github.com/Arylmera/Projet-Integration-App/wiki/Ressources-utilis%C3%A9es)
