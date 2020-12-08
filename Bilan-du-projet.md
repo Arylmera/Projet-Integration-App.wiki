@@ -7,9 +7,16 @@ rencontrées, sur les apprentissages et sur les perspectives apportées par ce
 
 ## Difficultés
 
+La prise en main de React et son passage en React-Native nous a pausé quelques soucis.
+
+React nous avons permis de lancer notre projet aussi bien sur IOS que sur Androïde. Commencer en React nous avons permis de nous familiariser avec les méthodes de développement propres à React et fu pour un grand nombre d'entre nous, notre première approche au développement d'une app mobile.
+
+Lors de notre passage en React-Native (_expo eject__), qui était nécessaire afin de pouvoir utiliser les quelque composent natifs dont nous avions besoin pour notre application, de nombreux problèmes on surgit. Effectivement, nous avons dû paramétrer nos simulateurs respectifs, aussi bien sur IOS que sur Android, et gérer les aspects respectifs de ceux-ci. Nous avons donc eu, pendant tout un sprint, des versions différentes de notre application et nous avons dû passer énormément de temps à tout remettre ensemble.
+
 ## Aspects conséquents
 
-# Améliorations possibles
+Pour ce projet d'intégration, nous avons décider d'intégrer le projet de traitement de signal.
+Certes des améliorations reste a apportées sur ce point (élaborées dans le rapport du projet de traitement de signal). Mais nous sommes capables de détecter un oiseaux par son chant.
 
 # Bilan global
 
