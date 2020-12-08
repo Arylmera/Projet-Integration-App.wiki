@@ -13,6 +13,8 @@ React nous avons permis de lancer notre projet aussi bien sur IOS que sur Andro�
 
 Lors de notre passage en React-Native (_expo eject__), qui était nécessaire afin de pouvoir utiliser les quelque composent natifs dont nous avions besoin pour notre application, de nombreux problèmes on surgit. Effectivement, nous avons dû paramétrer nos simulateurs respectifs, aussi bien sur IOS que sur Android, et gérer les aspects respectifs de ceux-ci. Nous avons donc eu, pendant tout un sprint, des versions différentes de notre application et nous avons dû passer énormément de temps à tout remettre ensemble.
 
+## Bugs restants
+
 ## Aspects conséquents
 
 Pour ce projet d'intégration, nous avons décider d'intégrer le projet de traitement de signal.
