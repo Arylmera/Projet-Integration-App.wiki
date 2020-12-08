@@ -19,4 +19,5 @@ Enfin sur les 22 tests réalisés. Nous arrivons à en faire passer 19. Pour ce 
 
 # Test accessibilité 
 
+[Lignes directrices de l'accessibilitée](https://developer.mozilla.org/fr/docs/Accessibilit%C3%A9/Checklist_accessibilite_mobile)
 
