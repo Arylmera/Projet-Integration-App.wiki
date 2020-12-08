@@ -8,4 +8,5 @@
 * Antoine Grégoire
 
 Download Android App: 
-[Menura: Bird Tracker](https://github.com/Arylmera/Projet-Integration-App/raw/develop/pka/app-release.apk)
+[Téléchargement PKA](https://github.com/Arylmera/Projet-Integration-App/raw/develop/pka/app-release.apk)
+[Google Store](https://play.google.com/store/apps/details?id=com.menuratest)
