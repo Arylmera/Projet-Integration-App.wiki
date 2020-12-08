@@ -80,5 +80,7 @@ Diminuer le nombre de données stockées dans notre base de données s'inscrit �
 
 # Accessibilité de l'application
 
+[Lignes directrices de l'accessibilitée](https://developer.mozilla.org/fr/docs/Accessibilit%C3%A9/Checklist_accessibilite_mobile)
+
 * Pour permettre une navigation plus agréable sur notre app, nous avons fait le choix de proposer à l'utilisateur de changer le thème de son application. Dès lors, il est assez facile de proposer des thèmes plus contrastés que d'autre pour les utilisateur malvoyants.
 * Dans la partie tips, nous proposons à l'utilisateur un quiz sur les oieaux. Celui-ci affiche la réponse correcte en verte en fausse en rouge mais pour les daltoniens , ce n'est pas possible donc c'est pour cette raison que nous avons rajouter un texte après chaque réponse pour permettre à ses personnes d'avoir les réponses.
