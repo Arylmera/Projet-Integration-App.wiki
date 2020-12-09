@@ -28,7 +28,7 @@ Liens vers les points pour évaluation :
 
 4.8 [Explications de ce qui a été réalisé pour la configuration serveur](https://github.com/Arylmera/Projet-Integration-App/wiki/Serveur-Mis-en-place)
 
-5.6 (optionnel car passe en bonus) Outils de mesure de metrics mis en place 
+5.6 [Outils de mesure de metrics mis en place](https://github.com/Arylmera/Projet-Integration-App/wiki/Metrics)
 
 6.1-2-3 [Explications de ce qui a été réalisé pour les tests](https://github.com/Arylmera/Projet-Integration-App/wiki/Tests-et-choix-des-tests)
 
