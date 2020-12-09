@@ -54,6 +54,6 @@ Comme pour OVH, Firebase définit ses règles de sécurité et de confidentialit
 ## Test du site Web
 `Securi` https://sitecheck.sucuri.net/results/https/projet-int-ca671.web.app/home
 
-`QUALYS` https://www.ssllabs.com/ssltest/analyze.html?d=projet-int-ca671.web.app&hideResults=on
+`Qualys` https://www.ssllabs.com/ssltest/analyze.html?d=projet-int-ca671.web.app&hideResults=on
 ## Test de l'application 
 `SansDroid` http://sanddroid.xjtu.edu.cn/report?apk_md5=67749EE46604E7D9DC9386C98F9756B0
