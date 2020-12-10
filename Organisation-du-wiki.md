@@ -38,6 +38,6 @@ Liens vers les points pour évaluation :
 
 7.5 [Votre approche d'un point de vue légal et GDPR](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-l%C3%A9gale-et-GDPR)
 
-8.1 (optionnel) modèle financier de votre projet ⚠️Nous n'avons pas mis en place de modèle financier⚠️
+8.1 [(optionnel) modèle financier de votre projet](https://github.com/Arylmera/Projet-Integration-App/wiki/Plan-financier)
 
 9.1  [Outil et compte-rendu pour tester l'accessibilité de l'application](https://github.com/Arylmera/Projet-Integration-App/wiki/Approche-Ethique)
