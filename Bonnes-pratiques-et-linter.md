@@ -1,6 +1,4 @@
-# Bonnes pratiques et linter
-
-## Bonnes pratiques
+# Bonnes pratiques
 - arborescence des fichiers claire
 - noms des fichiers explicites
 - noms des variables explicites
@@ -9,7 +7,7 @@
 - le state est utilisé pour refresh une vue, jamais le forceUpdate()
 - Utilisation des mêmes éléments pour une homogénéité (TouchableOpacity et jamais Button, MaterialIcons et pas un autre type, ...)
 
-## Linter
+# Linter
 Utilisation de ESLint (npx eslint . --fix) comme linter pur avec les standard de React Native Community avec Prettier (Style du code) lancé avec la commande du linter.
 ### règles pour ESLint
 ### règles pour prettier
