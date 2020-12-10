@@ -22,4 +22,5 @@ Les tests ont été effectué avec le framework JEST. C'est le framework le plus
 
 ### Test coverage
 
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverageZoom.png)
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverage.png)
