@@ -54,6 +54,14 @@ Comme pour OVH, Firebase définit ses règles de sécurité et de confidentialit
 ## Test du site Web
 `Securi` https://sitecheck.sucuri.net/results/https/projet-int-ca671.web.app/home
 
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Securite/Securi1.png)
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Securite/Securi2.png)
+
 `Qualys` https://www.ssllabs.com/ssltest/analyze.html?d=projet-int-ca671.web.app&hideResults=on
+
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Securite/Qualys1.png)
+
 ## Test de l'application 
 `SansDroid` http://sanddroid.xjtu.edu.cn/report?apk_md5=67749EE46604E7D9DC9386C98F9756B0
+
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Securite/SandDroid.png)
