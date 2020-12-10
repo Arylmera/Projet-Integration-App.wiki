@@ -21,9 +21,11 @@ Les tests ont été effectués avec le framework JEST. C'est le framework le plu
 ### Test coverage
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverageZoom.png)
+
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverage.png)
 
 # API
 
-des test de statut et de vitesse ont été réalisés sur les requêtes de l'API (Postman), voici un exemple ave la requête de recherche sur les oiseaux:
+- des test de statut et de vitesse ont été réalisés sur les requêtes de l'API (Postman), voici un exemple ave la requête de recherche sur les oiseaux:
+
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/api.png)
