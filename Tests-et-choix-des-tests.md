@@ -21,6 +21,6 @@ Les tests ont été effectué avec le framework JEST. C'est le framework le plus
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/resultatTests.png)
 
 ### Test coverage
-[rapport complet](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/MenuraTest/coverage/lcov-report/index.html)
+![](https://github.com/Arylmera/Projet-Integration-App/blob/develop/MenuraTest/coverage/lcov-report/index.html)
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverage.png)
