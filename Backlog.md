@@ -533,29 +533,6 @@ Tâches techniques
 
 </details>
 
-----------
-#### `US19.1` En tant qu'utilisateur je veux que le site vitrine soit développer en intégration continue
-<details>
-<summary> Detail </summary>
-
-Description
-----------
-Un site internet déployé et testé à chaque mise à jour de celui-ci.
-
-
-Acceptation
-----------
-- Site web accessible
-- Déploiement automatique
-
-Tâches techniques
-----------
-- Mise en place du déploiement automatique.
-- Mise en place de tests automatiques.
-
-`Nilens Arnaud` 
-
-</details>
 
 ----------
 #### `US20` En tant qu'utilisateur je peux m'entrainer à la reconnaissance des oiseaux par leur photo
