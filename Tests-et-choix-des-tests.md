@@ -1,4 +1,4 @@
-Les tests ont été effectué avec le framework JEST. C'est le framework le plus utilisé pour les tests en react native et il est déjà installé et prêt à fonctionner lors de la création d'un projet react native sur l'IDE WebStorm. Pour réalisé les tests il a fallu faire un mock (une copie fonctionnelle) du store, du storage ainsi que de la navigation.
+Les tests ont été effectués avec le framework JEST. C'est le framework le plus utilisé pour les tests en react native et il est déjà installé et prêt à fonctionner lors de la création d'un projet react native sur l'IDE WebStorm. Pour réaliser les tests il a fallu faire un mock (une copie fonctionnelle) du store, du storage ainsi que de la navigation.
 
 ### Différents tests ont été réalisés
 
@@ -22,3 +22,8 @@ Les tests ont été effectué avec le framework JEST. C'est le framework le plus
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverageZoom.png)
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverage.png)
+
+# API
+
+des test de statut et de vitesse ont été réalisés sur les requêtes de l'API (Postman), voici un exemple ave la requête de recherche sur les oiseaux:
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/api.png)
