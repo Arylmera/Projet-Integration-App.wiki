@@ -55,7 +55,7 @@ Un système officiel est déjà présent par [INSTITUT ROYAL DES SCIENCES NATURE
 
 ## Forum entre les personnes sur la page web
 
-Une forum de discussion pourrait être mis en place sur le site web associé a notre application.
+Un forum de discussion pourrait être mis en place sur le site web associé a notre application.
 Celui-ci pourrait comporter différents parties tel que:
 - une page personnelle gérée par l'utilisateur afin de mettre en avant ces découvertes ou moment avec les oiseaux- Des forums d'entraide entre les utilisateurs.- Des pages officiels des différents organismes publics voulant pouvoir toucher les internautes concernés et fournir des informations aux personnes intéressées.
 
