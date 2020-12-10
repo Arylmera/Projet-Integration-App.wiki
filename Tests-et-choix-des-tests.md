@@ -1,20 +1,25 @@
 # Tests et choix des tests
 
-Les tests ont été effectué avec le frameworks JEST. Un type de test effectué est le test par matchers communs. Qui est la façon la plus simple de tester une égalité commune. comme dans l'exemple si dessous on l'on test la function de connexion par email. donc ce test fonctionne de la façon suivante. Il récupère la valeur du component email ici qui se présente sous le nom de "_emailTextInputChanged" avec la valeur "Gregoire@gmail". Nous pouvons donc facilement à l'aide de cette fonction traiter et tester tous les autres champs à remplir lors de la connexion.
+Les tests ont été effectué avec le framework JEST. C'est le framework le plus utilisé pour les tests en react native et il est déjà installé et prêt à fonctionner lors de la création d'un projet react native sur l'IDE WebStorm. Pour réalisé les test il a fallu faire un mock (une copie fonctionnelle) du store, du storage ainsi que de la navigation.
+
+### Différents tests ont été réalisés
+
+- des tests par snapshot pour vérifier si le render s'effectue sans crash et également pour vérifier qu'il n'y ai pas eu de changement non volontaire dasn le render des components au fil du temps.
+
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/snapshot.png)
+
+- des tests sur les fonctions et l'utilisation des components ainsi que des test sur la présence de tous les éléments désirés sur une vue.
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/test1.PNG)
 
-
-Ensuite Nous avons aussi tester le style des props grâce à la fonction suivante. Ici nous testons la couleur du props ayant l'id 'text'. Pour que le test soit valider il faut que la couleur annoncer dans le test soit la même que celle du props en l'occurrence rouge dans ce cas ci. A l'aide de ce type de test on peut facilement tester toutes les propriété de nos props en changent très peu de choses. 
-
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/test2.PNG)
-
-Enfin nous avons aussi tester l'inégalité dans nos tests. Afin d'être sur que notre programme prenait bien en compte le fait d'une égalité ou non. Dans ce cas si nous testons que le programme reconnait bien qu'il y a une différence entre le mot 'mésange' et le mot 'moineau'.
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/test3.PNG)
 
-Enfin, vous trouverez ci-dessous un résumé des tests lancés grâce à la commande `npm test`
+### Résultat de nos tests (npm test)
 
-![](https://github.com/Arylmera/Projet-Integration-App/blob/test/Images/screen%20tests/testconclu.PNG)
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/resultatTests.png)
 
+### Test coverage
 
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/coverage.png)
