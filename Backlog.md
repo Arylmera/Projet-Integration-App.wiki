@@ -566,3 +566,4 @@ Tâches techniques
 2. API
 3. Capteur
 4. Traitement des signaux
+5. Tests
