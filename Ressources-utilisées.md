@@ -46,3 +46,8 @@
 # Déploiement IOS: 
 
 - https://wiki.saucelabs.com/display/DOCS/Creating+an+ipa+File
+
+# Financier
+
+- https://coopindus.fr/wp-content/uploads/2018/02/CoopIndus-Processus-industrialisation.pdf
+- https://fr.glassdoor.be/Salaires/javascript-developer-salaire-SRCH_KO0,20.htm
