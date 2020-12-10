@@ -4,16 +4,30 @@
 
 La prise en main de React et son passage en React-Native nous a pausé quelques soucis.
 
-React nous avons permis de lancer notre projet aussi bien sur IOS que sur Androïde. Commencer en React nous avons permis de nous familiariser avec les méthodes de développement propres à React et fu pour un grand nombre d'entre nous, notre première approche au développement d'une app mobile.
+React nous a permis de lancer notre projet aussi bien sur IOS que sur Androïd. Commencer en React nous a permis de nous familiariser avec les méthodes de développement propres à React et fut pour un grand nombre d'entre nous, notre première approche au développement mobile.
 
-Lors de notre passage en React-Native (_expo eject__), qui était nécessaire afin de pouvoir utiliser les quelque composent natifs dont nous avions besoin pour notre application, de nombreux problèmes on surgit. Effectivement, nous avons dû paramétrer nos simulateurs respectifs, aussi bien sur IOS que sur Android, et gérer les aspects respectifs de ceux-ci. Nous avons donc eu, pendant tout un sprint, des versions différentes de notre application et nous avons dû passer énormément de temps à tout remettre ensemble.
+Lors de notre passage en React-Native (_expo eject__), qui était nécessaire afin de pouvoir utiliser les quelques composents natifs dont nous avions besoin pour notre application, de nombreux problèmes on surgit. Effectivement, nous avons dû paramétrer nos simulateurs respectifs, aussi bien sur IOS que sur Android, et gérer les aspects respectifs de ceux-ci. Nous avons donc eu, pendant tout un sprint, des versions différentes de notre application et nous avons dû passer énormément de temps à tout remettre ensemble.
+
+Egalement, la gestion des rafraichissement des vues interdépendantes via le state est une chose peu évidente en react native et nous avons parfois du adapter la construction de notre code pour contourner ce problème.
 
 ## Bugs restants
+- retour en arrière navigation native
+- rafraichissement de l'Icone d'avatar seulement avec reload
+- pas de fin au quiz
 
 ## Aspects conséquents
 
 Pour ce projet d'intégration, nous avons décider d'intégrer le projet de traitement de signal.
 Certes des améliorations reste a apportées sur ce point (élaborées dans le rapport du projet de traitement de signal). Mais nous sommes capables de détecter un oiseaux par son chant.
+
+La gestion des utilisateurs est efficace et sûre. Les comptes sont sécurisés et un bon nombre de fonctionnalités a pu être implémenté comme la récupération de mot de passe, la vérification des emails, la suppression des comptes ou encore la modifications des comptes.
+
+La sécurité est présente sur tout les éléments du projet avec l'authentification Firebase, les tokens API, HTTPS, VPS sécurisé.
+
+Pour conclure le projet, nous l'avons rendu disponible pour montrer que c'est un travail réalisé avec sérieux et en allant au bout des choses. Notre apllication est réellement passée en native et est suffisamment complète et sûre que pour être installée sur un smartphone. En effet, nous avons pu sortir un pka (android) et un ipa (ios) installable sur un smartphone et fonctionnel. Le pka est même disponible sur le Google store et donc validé par le système de vérification pré production du store.
+
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Stores/StoreAndroid2.jpg)
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Stores/StoreAndroid.jpg)
 
 # Améliorations possibles
 
@@ -64,6 +78,13 @@ Une telle approche augmenterait sensiblement la précision et le taux de détect
 # Bilan personnel
 
 ### Crenier Amaury
+Je suis fier du travail accompli et du résultat de notre projet. Tout n'est pas parfait mais le projet a été mené du début jusqu'à la fin en ne sautant aucune étape.
+
+C'est clairement mon projet le plus abouti et celui dans lequel j'ai investi le plus de temps. J'ai appris énormément de nouveaux concepts et surtout j'ai appris le développement mobile ce qui était un objectif personnel.
+
+D'un point de vue du travail d'équipe, j'ai rapidement touvé ma place en tant que motivateur bien aidé par mon rôle de product owner. J'ai continuellement proposé de nouvelles idées pour améliorer notre application et j'ai passé beaucoup de temps à essayer d'améliorer nos fonctionnalités et l'exppérience utilisateur.
+
+Enfin, il n'a pas toujours été facile de travailler en groupe car la motivation, le rythme de travail et l'expérience de chaque étudiant peu grandement différer. Mais j'ai toujours pris la peine de discuter avec les membres du groupe à motiver et au final chacun à réussi à s'exprimer et trouver sa place.
 
 ____
 ### Lemer Guillaume
