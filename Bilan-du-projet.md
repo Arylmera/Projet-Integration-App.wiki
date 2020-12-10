@@ -26,8 +26,8 @@ La sécurité est présente sur tout les éléments du projet avec l'authentific
 
 Pour conclure le projet, nous l'avons rendu disponible pour montrer que c'est un travail réalisé avec sérieux et en allant au bout des choses. Notre apllication est réellement passée en native et est suffisamment complète et sûre que pour être installée sur un smartphone. En effet, nous avons pu sortir un pka (android) et un ipa (ios) installable sur un smartphone et fonctionnel. Le pka est même disponible sur le Google store et donc validé par le système de vérification pré production du store.
 
-![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Stores/StoreAndroid2.jpg)
-![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Stores/StoreAndroid.jpg)
+<img src="https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Stores/StoreAndroid2.jpg" height="500"/>
+<img src="https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Stores/StoreAndroid.jpg" height="500"/>
 
 # Améliorations possibles
 
