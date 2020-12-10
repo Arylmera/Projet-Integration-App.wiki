@@ -36,5 +36,5 @@
 
 17. [Liens utiles](https://github.com/Arylmera/Projet-Integration-App/wiki/Liens-utiles)
 
-18. [Plan Financier](https://coopindus.fr/wp-content/uploads/2018/02/CoopIndus-Processus-industrialisation.pdf)
+18. [Plan Financier](https://github.com/Arylmera/Projet-Integration-App/wiki/Plan-financier)
 
