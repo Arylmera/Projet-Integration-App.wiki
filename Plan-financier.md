@@ -1,10 +1,11 @@
-Tous les coûts sont pris au minimum et peuvent augmenter en fonction de l'expérience des développeur et l'échelle de production. On part d'une startup existante et donc les coût de création d'entreprise ne sont pas pris en compte.
+Tous les coûts sont pris à minima et peuvent augmenter en fonction de l'expérience des développeurs et de l'échelle de production. On part d'une startup existante et donc les coût de création d'entreprise ne sont pas pris en compte.
 
 Le projet à atteint 688 heures de travail pour arrivé à la première version complète de production cela revient à 86 jours complets.
 
-Tous frais compris un développeur coûte au minimum 300 euros par jour à l'employeur, on peut donc estimé que le développement total du projet près de 26000 euros.
+Tous frais compris un développeur coûte au minimum 300 euros par jour à l'employeur, on peut donc estimer que le développement total du projet atteint un coût de près de 26000 euros.
 
 Ensuite, il faut produire notre capteur en usine et passer par plusieurs étapes que l'on peut estimées:
+
 - design industriel et mécanique: 15000 euros
 - conception électronique: 10000 euros
 - coût des prototypes: 200 euros pièces
