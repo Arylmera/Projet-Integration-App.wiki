@@ -1,6 +1,6 @@
 * Schéma BDD
 
-![](https://github.com/Arylmera/Projet-Integration/blob/develop/Images/schemaDB.png)
+![](https://github.com/Arylmera/Projet-Integration-App/blob/develop/Images/SchemasTechniques/schemaDB.png)
 
 * Diagramme de classes
 
