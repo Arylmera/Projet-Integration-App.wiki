@@ -1,5 +1,3 @@
-# Tests et choix des tests
-
 Les tests ont été effectué avec le framework JEST. C'est le framework le plus utilisé pour les tests en react native et il est déjà installé et prêt à fonctionner lors de la création d'un projet react native sur l'IDE WebStorm. Pour réalisé les tests il a fallu faire un mock (une copie fonctionnelle) du store, du storage ainsi que de la navigation.
 
 ### Différents tests ont été réalisés
