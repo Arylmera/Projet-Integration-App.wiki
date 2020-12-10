@@ -9,5 +9,9 @@
 
 # Linter
 Utilisation de ESLint (npx eslint . --fix) comme linter pur avec les standard de React Native Community avec Prettier (Style du code) lancé avec la commande du linter.
+
 ### Règles pour ESLint
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Linter/ESLint.png)
+
 ### Règles pour prettier
+![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Linter/Prettier.png)
