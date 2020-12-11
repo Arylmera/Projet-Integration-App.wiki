@@ -513,13 +513,13 @@ Description
 ----------
 Un site internet contenant toutes les informations sur le produit, l'application ainsi que le projet.
 Celui-ci est composé de 3 pages:
-- Une page informative 
+- Une page d'accueil 
 - Une page de présentation du projet
 - Une page de statistiques
 
 Prérequis
 ----------
-- Mise en place du déploiement automatique du site.
+- Mise en place du déploiement continu du site.
 
 Acceptation
 ----------
@@ -527,7 +527,10 @@ Acceptation
 
 Tâches techniques
 ----------
-- Mise en place de chaque page.
+- Mise en place des pages.
+- Mise en place d'une barre de navigation.
+- Mise en place du routage inter-pages.
+- Mise en place d'un site responsive.
 
 `Nilens Arnaud` 
 
