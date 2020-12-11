@@ -550,13 +550,21 @@ Sur la page tips je trouve un bouton quiz. en cliquant us rcelui ci je me vois p
 Acceptation
 ----------
 - Etant donné que je clique sur le lien d'une page, je suis redirigé sur celle-ci.
+- Etant donné que je clique sur le lien d'une page, je me trouve fasse à 10 questions.
 - Etant donné que je clique sur une réponse je sais si elle est bonne ou non.
+- Etant donné que j'ai coché une réponse je ne peu plus la refaire sauf si je quitte le quiz.
+- Etant donné que j'ai cliquer sur une mauvaise réponse, la case de la questions se remet avec un air rouge.
+- Etant donné que j'ai cliquer sur une bonne réponse, la case de la questions se remet avec un air vert.
+
 
 Tâches techniques
 ----------
 - centralisation des questions.
 - mise en page de chaque questions.
 - mise en place du système de vérification grâce à un code couleur.
+- mise en place des 10 questions.
+- mise en place des 4 possibilités de choix de chaque questions.
+
 
 `Antoine Grégoire` 
 
