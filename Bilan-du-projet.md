@@ -95,8 +95,7 @@ Nous avons eu énormément des tâches administratives pour la gestion du groupe
 
 Je suis quand même ravi de l'application que nous avons pu fournir en finalité. J'ai pu apprendre un grand nombre de choses autant sur le plan de la gestion d'un groupe de développement, que sur le développement d'application mobile à proprement parler. Mais également sur  les oiseaux et la manière de protéger notre écosystème et leurs espèces.
 
-Un tel projet fu épuisent a côté des autres cours et projets que nous avions également. Mais le résultat fonctionnelle et les connaissances que nous avons pu acquérir durant ce projet compense le travail que nous avons du accomplir en groupe et je trouve que le résultat que nous avons en vaut la peine.
-
+Un tel projet fu épuise à côté des autres cours et projets que nous avions également. Mais le résultat fonctionnel et les connaissances que nous avons pu acquérir durant ce projet compensent le travail que nous avons dû accomplir en groupe et je trouve que le résultat que nous avons en vaut la peine.
 ____
 ### Nilens Arnaud
 J'ai trouvé ce projet assez lourd. De plus il prenait énormément de temps, difficile à trouver au milieu de la charge de travail demandée dans tout les cours ce quadri-ci. 
