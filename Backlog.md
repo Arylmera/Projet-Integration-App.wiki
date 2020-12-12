@@ -535,7 +535,9 @@ Tâches techniques
 `Nilens Arnaud` 
 
 </details>
+[Maquette dans Trello](https://trello.com/c/lAtDsyoD/39-us19-site-vitrine-sprint-3-8-points)
 
+----------
 #### `US19.1` En tant qu'utilisateur je veux avoir un forum pour joindre d'autres utilisateurs
 <details>
 <summary> Detail </summary>
