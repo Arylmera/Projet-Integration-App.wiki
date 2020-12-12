@@ -512,29 +512,55 @@ Tâches techniques
 Description
 ----------
 Un site internet contenant toutes les informations sur le produit, l'application ainsi que le projet.
-Celui-ci est composé de 3 pages:
-- Une page d'accueil 
-- Une page de présentation du projet
-- Une page de statistiques
+Celui-ci est composé d'une barre de navigation fixe à chaque page ainsi que de 3 pages:
+- Une page d'accueil contenant un bref résumé du projet 
+- Une page de présentation du projet, de l'équipe et de l'application
+- Une page de statistiques du nombre d'oiseaux recensés, du nombre de capteurs actifs, du nombre de téléchargement de l'application et du dernier oiseau recensé
+
+La barre de navigation est composée de 3 parties:
+- Un menu (à gauche de la barre)
+- Une icone 'App Store' (à droite de la barre)
+- Une icone 'Play Store' (à droite de la barre)
+
+Lorsqu'on clique sur le menu de la barre de navigation, un menu déroulant s'ouvre avec 4 options:
+- Accueil
+- A propos
+- Statistiques
+- Forum
 
 Prérequis
 ----------
 - Mise en place du déploiement continu du site.
 
+Charte Graphique
+----------
+- Utilisation de Bootstrap
+- Couleur primaire : #41B3A3
+- Les titres doivent appliquer la couleur primaire
+- Les éléments des pages doivent être centrés
+- Toutes les pages doivent avoir la barre de navigation
+- La barre de navigation est fixe en haut de la page
+- La barre de navigation est transparente tant que l'utilisateur n'a pas scrollé vers le bas
+
 Acceptation
 ----------
-- Etant donné que je clique sur le lien d'une page, je suis redirigé sur celle-ci.
+- Etant donné que je clique sur le lien 'Accueil', je suis redirigé vers la page d'accueil.
+- Etant donné que je clique sur le lien 'A propos', je suis redirigé vers une page d'information.
+- Etant donné que je clique sur le lien 'Statistiques', je suis redirigé vers une page de statistiques.
+- Etant donné que je sur le lien 'Forum', je suis redirigé sur le forum.
+- Etant donné que je sur l'icone 'Apple Store', je suis redirigé vers une page de téléchargement de l'application pour les appareils IOS.
+- Etant donné que je sur l'icone 'Play Store', je suis redirigé vers la page de téléchargement de l'application sur le Play Store pour les appareils Android.
 
 Tâches techniques
 ----------
 - Mise en place des pages.
 - Mise en place d'une barre de navigation.
 - Mise en place du routage inter-pages.
-- Mise en place d'un site responsive.
+- Mise en place d'un site en responsive design.
 
 Liens
 ----------
-[Maquette dans Trello](https://trello.com/c/lAtDsyoD/39-us19-site-vitrine-sprint-3-8-points)
+[Maquettes dans Trello](https://trello.com/c/lAtDsyoD/39-us19-site-vitrine-sprint-3-8-points)
 
 `Nilens Arnaud` 
 
