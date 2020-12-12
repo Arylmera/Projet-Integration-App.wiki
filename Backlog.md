@@ -536,6 +536,26 @@ Tâches techniques
 
 </details>
 
+#### `US19.1` En tant qu'utilisateur je veux avoir un forum pour joindre d'autres utilisateurs
+<details>
+<summary> Detail </summary>
+
+Description
+----------
+
+Prérequis
+----------
+
+Acceptation
+----------
+
+Tâches techniques
+----------
+
+`Nilens Arnaud` 
+
+</details>
+
 
 ----------
 #### `US20` En tant qu'utilisateur je peux m'entrainer à la reconnaissance des oiseaux par leur photo
