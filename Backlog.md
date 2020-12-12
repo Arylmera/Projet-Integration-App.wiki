@@ -532,10 +532,13 @@ Tâches techniques
 - Mise en place du routage inter-pages.
 - Mise en place d'un site responsive.
 
+Liens
+----------
+[Maquette dans Trello](https://trello.com/c/lAtDsyoD/39-us19-site-vitrine-sprint-3-8-points)
+
 `Nilens Arnaud` 
 
 </details>
-[Maquette dans Trello](https://trello.com/c/lAtDsyoD/39-us19-site-vitrine-sprint-3-8-points)
 
 ----------
 #### `US19.1` En tant qu'utilisateur je veux avoir un forum pour joindre d'autres utilisateurs
