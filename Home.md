@@ -9,6 +9,6 @@
 
 Download Android App:
 
-[Téléchargement PKA](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/MenuraTest/android/app/release/app-release.apk)
+[Téléchargement PKA](https://github.com/Arylmera/Projet-Integration-App/blob/develop/MenuraTest/android/app/release/app-release.apk)
 
 [Google Store](https://play.google.com/store/apps/details?id=com.menuratest)
