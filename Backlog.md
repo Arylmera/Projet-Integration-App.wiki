@@ -515,7 +515,7 @@ Un site internet contenant toutes les informations sur le produit, l'application
 Celui-ci est composé d'une barre de navigation fixe à chaque page ainsi que de 3 pages:
 - Une page d'accueil contenant un bref résumé du projet 
 - Une page de présentation du projet, de l'équipe et de l'application
-- Une page de statistiques du nombre d'oiseaux recensés, du nombre de capteurs actifs, du nombre de téléchargement de l'application et du dernier oiseau recensé
+- Une page de statistiques du nombre d'oiseaux recensés, du nombre de capteurs actifs et du dernier oiseau recensé
 
 La barre de navigation est composée de 3 parties:
 - Un menu (à gauche de la barre)
