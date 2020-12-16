@@ -25,6 +25,16 @@
 - https://nichoirs.net/page4.html
 - https://aboutreact.com/react-native-chart-kit/
 - https://www.thelearninguy.com/react-native-require-image-using-dynamic-names
+- https://firebase.google.com/docs/auth/admin/manage-users
+- https://firebase.google.com/docs/admin/setup
+- https://medium.com/better-programming/react-native-firebase-authentication-7652e1d2c8a2
+- https://github.com/Polidea/react-native-ble-plx/issues/730
+- https://firebase.google.com/docs/auth/admin/verify-id-tokens#web
+- https://stackoverflow.com/questions/37487283/firebase-3-x-token-session-expiration
+- https://reactnative.dev/docs/platform-specific-code
+- https://www.npmjs.com/package/react-native-svg-charts
+- https://blog.theodo.com/2017/03/how-to-create-an-authentication-system-and-a-persistent-user-session-with-react-native/
+
 
 # API Externes:
 
@@ -36,6 +46,8 @@
 
 - https://reactnative.dev/docs/testing-overview
 - https://medium.com/react-native-training/learning-to-test-react-native-with-jest-part-1-f782c4e30101
+- https://callstack.github.io/react-native-testing-library/docs/redux-integration/
+- https://miragejs.com/quickstarts/react-native/react-native-testing-library/
 
 # Python :
 
