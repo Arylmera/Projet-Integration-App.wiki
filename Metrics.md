@@ -10,3 +10,5 @@ suivi de la bande passante entrante et sortante du VPS
 
 # Google Analytics
 suivi de l'audience sur le site web vitrine
+
+![](https://github.com/Arylmera/Projet-Integration-App/blob/develop/Images/Metrics/analyticsStats.png)
