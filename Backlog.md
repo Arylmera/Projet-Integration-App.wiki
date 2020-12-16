@@ -596,16 +596,17 @@ Tâches techniques
 Description
 ----------
 
-Sur la page tips je trouve un bouton quiz. en cliquant us rcelui ci je me vois proposer plusieurs questions de reconnaissance visuel d'oiseau.
+Sur la page tips je trouve un bouton quiz qui me redirigera vers la page tips. En cliquant sur celui-ci je me vois proposer plusieurs questions de reconnaissance visuel d'oiseau. Ces questions se composeront de une photo comme base de question et de quatre propositions qui seront des noms d'oiseaux différents dont un seul sera valide à chaque question. Il ne sera possible que de choisir une fois une des quatres réponses pour chaque questions. Le seul moyen de refaire les questions est de quitter le quiz et revenir ensuite dessus.
 
 Acceptation
 ----------
 - Etant donné que je clique sur le lien d'une page, je suis redirigé sur celle-ci.
-- Etant donné que je clique sur le lien d'une page, je me trouve fasse à 10 questions.
+- Etant donné que je clique sur le lien d'une page, je me trouve fasse à une liste déroulante de 10 questions.
 - Etant donné que je clique sur une réponse je sais si elle est bonne ou non.
 - Etant donné que j'ai coché une réponse je ne peu plus la refaire sauf si je quitte le quiz.
 - Etant donné que j'ai cliquer sur une mauvaise réponse, la case de la questions se remet avec un air rouge.
 - Etant donné que j'ai cliquer sur une bonne réponse, la case de la questions se remet avec un air vert.
+- Etant donné que je veux refaire le quiz je dois revenir à la page précédente et ensuite revenir sur le quiz.
 
 
 Tâches techniques
@@ -615,6 +616,7 @@ Tâches techniques
 - mise en place du système de vérification grâce à un code couleur.
 - mise en place des 10 questions.
 - mise en place des 4 possibilités de choix de chaque questions.
+- mise en place des images de références pour les questions.
 
 
 `Antoine Grégoire` 
