@@ -11,9 +11,7 @@ Lors de notre passage en React-Native (_expo eject__), qui était nécessaire af
 Egalement, la gestion des rafraichissement des vues interdépendantes via le state est une chose peu évidente en react native et nous avons parfois du adapter la construction de notre code pour contourner ce problème.
 
 ## Bugs restants
-- retour en arrière navigation native
-- rafraichissement de l'Icone d'avatar seulement avec reload
-- pas de fin au quiz
+- Un retour en arrière sur la page des statistiques sans données donne un icône de chargement sans fin.
 
 ## Aspects conséquents
 
