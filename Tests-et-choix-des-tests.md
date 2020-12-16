@@ -26,6 +26,6 @@ Les tests ont été effectués avec le framework JEST. C'est le framework le plu
 
 # API
 
-- des test de statut et de vitesse ont été réalisés sur les requêtes de l'API (Postman), voici un exemple ave la requête de recherche sur les oiseaux:
+- des test de statut et de vitesse ont été réalisés sur les requêtes de l'API (Postman), voici un exemple avec la requête de recherche sur les oiseaux:
 
 ![](https://github.com/Arylmera/Projet-Integration-App/blob/Profil/Images/Tests/api.png)
